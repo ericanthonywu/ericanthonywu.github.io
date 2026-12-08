@@ -23,14 +23,13 @@
       status_text: "Available for New Projects",
       drawer_footer: "Senior Product Engineer & Technical Partner helping companies build reliable web applications and scalable backend systems.",
 
-      hero_badge: "SENIOR PRODUCT ENGINEER & TECHNICAL PARTNER",
       hero_title: 'Build and scale <span class="text-highlight">reliable web applications</span> and digital products.',
       hero_subtitle: 'I partner with founders and engineering teams to design, build, and optimize high-performance web platforms, backend APIs, and AI integrations. Backed by 7+ years of senior engineering experience with GoPay, Halodoc, and Noice.',
       hero_cta_primary: "Schedule Project Consultation",
-      hero_cta_secondary: "Explore Case Studies",
+      hero_cta_secondary: "View Case Studies",
 
       hero_metrics_badge: "CORE DELIVERABLES",
-      hero_metrics_title: "what can i deliver for your business:",
+      hero_metrics_title: "What I Can Deliver for Your Business",
 
       metric1_stat: "Web & Apps",
       metric1_tag: "Full-Stack Engineering",
@@ -39,7 +38,7 @@
 
       metric2_stat: "Payments",
       metric2_tag: "Checkout & Revenue",
-      metric2_title: "Seamless Payment & Transaction Flows",
+      metric2_title: "Automated Payment & Checkout Flows",
       metric2_desc: "Integrate local and global payment gateways (Credit Cards, QRIS, Bank Transfers, Apple Pay) with automated invoicing to eliminate checkout friction and boost sales.",
 
       metric3_stat: "AI & Cloud",
@@ -47,7 +46,7 @@
       metric3_title: "AI Automations & Server Optimization",
       metric3_desc: "Deploy 24/7 AI assistants to handle customer inquiries automatically and optimize cloud server setups to reduce monthly running costs while ensuring high uptime.",
 
-      s1_eyebrow: "THE BUSINESS ADVANTAGE",
+      s1_eyebrow: "Business Advantage",
       s1_heading: "Practical engineering focused on speed, cost efficiency, and uptime.",
       s1_subtext: "Clear technical execution without unnecessary complexity. I manage the architecture, development, and cloud infrastructure so your platform runs efficiently.",
 
@@ -63,7 +62,7 @@
       val4_title: "Direct & Fast Execution",
       val4_text: "No middle managers, agency markups, or endless meetings. You work directly with a senior builder who turns your requirements into a working product on a clear schedule.",
 
-      s2_eyebrow: "CLIENT SUCCESS STORIES",
+      s2_eyebrow: "Client Case Studies",
       s2_heading: "Real Client Projects. Real Business Results.",
       s2_subtext: "See how businesses improved customer experience, automated sales inquiries, and modernized their systems.",
 
@@ -85,13 +84,13 @@
 
       c2_client: "GOTO FINANCIAL / GOPAY",
       c2_badge: "Millions of Active Users",
-      c2_title: "GoPay Insurance: Instant Digital Policy Purchasing & 30% Faster Checkouts",
-      c2_challenge: "GoPay needed a seamless, instant policy underwriting flow and automatic monthly billing for digital insurance products serving millions of app users.",
+      c2_title: "GoPay Insurance: Instant Digital Policy Purchasing & Faster Checkouts",
+      c2_challenge: "GoPay needed an instant policy underwriting flow and automatic monthly billing for digital insurance products serving millions of app users.",
       c2_solution: "Engineered core backend transaction flows, personalized product recommendations, automated recurring billing, and optimized checkout screen loading times.",
-      c2_outcome: "Reduced screen loading latency by 30%, lifted customer insurance purchase conversion by 15-20%, and delivered stable releases with zero production incidents.",
+      c2_outcome: "Reduced screen loading latency, improved the digital insurance purchase flow, and delivered stable production releases.",
       c2_tag1: "Fintech Core Engine",
       c2_tag2: "Automated Billing",
-      c2_tag3: "30% Faster Response",
+      c2_tag3: "Faster Checkout Response",
       c2_tag4: "High Stability",
 
       c3_client: "SINARMAS GROUP / 1ENGAGE",
@@ -110,7 +109,7 @@
       c4_title: "Optics POS: Rescuing an Abandoned Retail System & Training Store Staff",
       c4_challenge: "The optical store was left with a broken, unfinished checkout system after their previous developer disappeared, forcing store staff back to handwriting lens prescriptions on paper.",
       c4_solution: "Took full ownership to fix all checkout errors, added a smart search tool so staff can find patient prescription histories instantly, and provided hands-on staff training with reliable support.",
-      c4_outcome: "Cut checkout and prescription lookup times by over 50%, eliminated paper filing, and gave the business owner total peace of mind with responsive technical backing.",
+      c4_outcome: "Sped up checkout and prescription lookup, eliminated manual paper filing, and gave the store team responsive technical support.",
       c4_tag1: "System Rescue & Fixes",
       c4_tag2: "Hands-On Staff Training",
       c4_tag3: "Smart Prescription Search",
@@ -129,7 +128,7 @@
 
       m1_tag: "MOBILE E-COMMERCE",
       m1_title: "Splitoff Fashion Retail Platform",
-      m1_desc: "Built robust backend APIs and checkout systems powering iOS and Android shopping apps now active on Google Play Store and Apple App Store.",
+      m1_desc: "Built backend APIs and checkout systems powering iOS and Android shopping apps now active on Google Play Store and Apple App Store.",
 
       m2_tag: "CREATOR ECONOMY",
       m2_title: "Socialbread Marketing Platform",
@@ -140,12 +139,12 @@
       m3_desc: "Modernized enterprise healthcare administration systems, creating high-speed portals for corporate healthcare clients.",
 
       m4_tag: "AUDIO STREAMING",
-      m4_title: "Noice Platform (~80% Cost Savings)",
-      m4_desc: "Restructured data and caching infrastructure for Indonesia's premier audio platform, cutting monthly server hosting bills by ~80%.",
+      m4_title: "Noice Platform (Server Cost Optimization)",
+      m4_desc: "Restructured data and caching infrastructure for Indonesia's audio streaming platform, lowering monthly server hosting bills.",
 
-      s3_eyebrow: "HOW I CAN HELP YOU",
+      s3_eyebrow: "Services",
       s3_heading: "Complete Technology Solutions for Your Business",
-      s3_subtext: "Whether you're starting a new product, adding automation, or fixing an existing system, here is how we can work together:",
+      s3_subtext: "I build new web products, add workflow automation, and optimize existing systems.",
 
       srv1_title: "Custom Web Apps & SaaS Platforms",
       srv1_text: "Launch your custom web application, customer portal, or subscription platform. Includes modern design, secure customer logins, automated billing, and an easy management dashboard for your team.",
@@ -171,7 +170,7 @@
       srv4_i2: "Faster Screen Loading & Smoother User Experience",
       srv4_i3: "Zero-Downtime Improvements without Disrupting Users",
 
-      price_eyebrow: "WAYS TO WORK TOGETHER",
+      price_eyebrow: "Engagement Models",
       price_heading: "Simple, Transparent Engagement Models",
       price_subtext: "Clear milestone deliverables, direct communication, and you own 100% of your code and assets.",
       price1_badge: "FOCUSED SPRINT",
@@ -182,7 +181,7 @@
       price1_f2: "✓ Regular progress demos you can test",
       price1_f3: "✓ Complete handover & walkthrough",
 
-      price2_badge: "MOST POPULAR",
+      price2_badge: "FULL BUILD",
       price2_title: "End-to-End Product Build",
       price2_floor: "Custom Project Scope",
       price2_desc: "We take your product from idea to a live, working platform. Covers design, development, payments, and release in clear, manageable stages.",
@@ -199,30 +198,30 @@
       price3_f2: "✓ Ongoing system health & security checks",
       price3_f3: "✓ Priority on-call support for launches",
 
-      proc_eyebrow: "HOW WE WORK",
+      proc_eyebrow: "Process",
       proc_heading: "A Simple 4-Step Process from Idea to Launch",
-      proc_subtext: "Clear communication, regular progress updates, and zero technical headaches.",
-      proc1_title: "1. Goal & Scope Alignment",
+      proc_subtext: "Clear communication, regular progress demos, and full handover documentation.",
+      proc1_title: "Goal & Scope Alignment",
       proc1_text: "We discuss what you want to achieve, who your customers are, and define the essential features to launch without wasted time or budget.",
-      proc2_title: "2. Milestone Building & Previews",
+      proc2_title: "Milestone Building & Previews",
       proc2_text: "Work is built in focused stages. You get live preview links to test features as they are built, plus regular plain-language progress updates.",
-      proc3_title: "3. Real-World Testing & Training",
+      proc3_title: "Real-World Testing & Training",
       proc3_text: "We test payment flows and edge cases thoroughly, and I walk your team through how to use and manage everything easily.",
-      proc4_title: "4. Smooth Launch & Support",
-      proc4_text: "We launch your product live, hand over all accounts and credentials, and I provide ongoing support so you have total peace of mind.",
+      proc4_title: "Smooth Launch & Support",
+      proc4_text: "We launch your product live, hand over all accounts and credentials, and I provide post-launch support.",
 
-      s4_eyebrow: "ENTERPRISE TRACK RECORD",
-      s4_heading: "Trusted by Industry Leaders & Fast-Growing Companies",
+      s4_eyebrow: "Track Record",
+      s4_heading: "Companies & Teams I Have Worked With",
       s4_subtext: "Over 7 years of senior engineering experience delivering business outcomes across Southeast Asia's leading tech companies, conglomerates, and global brands.",
 
       acad_tag: "ACADEMIC FOUNDATION & CAREER TIMELINE",
       acad_title: "Bachelor of Information Systems, Universitas Tarumanagara",
-      acad_desc: "Engineering professionally since 2018 alongside university studies (graduated 2024 with published research on academic management systems in the peer-reviewed JIKSI journal), following intensive graduate web engineering training at Purwadhika Startup & Coding School.",
+      acad_desc: "I completed intensive web engineering training at Purwadhika Startup & Coding School. I started engineering professionally in 2018 alongside my university studies. In 2024, I graduated and published research on academic management systems in the JIKSI journal.",
 
       tech_cv_tag: "TECHNICAL ARCHITECTURE & DEEP-DIVE",
       tech_cv_title: "Looking for Technical Code Demos & Full-Time Engineer CV?",
-      tech_cv_desc: "Explore my dedicated software engineering portfolio featuring interactive terminal interfaces, WebGL animations, and distributed backend architecture matrix.",
-      tech_cv_btn: "Explore Developer Portfolio →",
+      tech_cv_desc: "View my software engineering portfolio with interactive terminal interfaces, WebGL animations, and backend system architecture diagrams.",
+      tech_cv_btn: "View Developer Portfolio",
 
       c1_role: "Lead Technical Partner",
       c1_scope: "6-Week Sprint",
@@ -231,12 +230,12 @@
       c4_role: "System Rescue & Build",
       c4_scope: "POS + AI",
 
-      ent_eyebrow: "ENTERPRISE EXPERIENCE",
+      ent_eyebrow: "Enterprise Experience",
       ent_heading: "Proven Experience with High-Traffic Platforms",
       ent_c1_title: "Digital Insurance & Fast Checkouts",
-      ent_c1_desc: "Sped up checkout response times by 30% and lifted purchase conversion by 15-20% for GoPay insurance products.",
+      ent_c1_desc: "Improved checkout response times and streamlined the digital insurance purchase flow for GoPay users.",
       ent_c2_title: "Hosting & Server Cost Savings",
-      ent_c2_desc: "Restructured data workflows for audio streaming platform Noice, reducing monthly server bills by ~80%.",
+      ent_c2_desc: "Restructured data workflows for audio streaming platform Noice to lower monthly server hosting costs.",
       ent_c3_title: "Corporate Healthcare Portals",
       ent_c3_desc: "Built fast, reliable administrative portals for Halodoc B2B corporate healthcare clients.",
       ent_c4_title: "Creator Marketplaces & Mobile Shopping",
@@ -247,8 +246,8 @@
       proc3_step: "STEP 03",
       proc4_step: "STEP 04",
 
-      faq_eyebrow: "COMMON QUESTIONS",
-      faq_heading: "Everything You Need to Know Before Working Together",
+      faq_eyebrow: "Common Questions",
+      faq_heading: "Code Ownership & Confidentiality",
       faq_subtext: "Clear answers on code ownership, confidentiality, and project delivery.",
       faq1_q: "Who owns the code and intellectual property?",
       faq1_a: "You own 100% of all intellectual property, source code, repositories, and credentials upon milestone delivery. No proprietary lock-in, no hidden licensing fees.",
@@ -257,15 +256,17 @@
 
       tz_title: "BASE TIMEZONE: JAKARTA (WIB / UTC+7)",
       tz_status_live: "Working Hours Active",
-      tz_overlap_note: "Based in Jakarta (WIB / UTC+7). Flexible and open to coordinating synchronous meeting hours across US, European, and APAC timezones upon discussion.",
+      tz_overlap_note: "I am based in Jakarta (WIB / UTC+7) and can schedule meetings across US, European, and APAC timezones.",
 
-      cform_eyebrow: "LET'S TALK",
+      cform_eyebrow: "Contact",
       cform_title: "Ready to build or improve your digital product?",
       cform_desc: "Tell me what you're looking to build or solve, and let's discuss the best, most cost-effective way to get it done.",
       trust_timezone: "Global Collaboration: Overlapping with US, Europe & APAC",
       trust_flexible: "Flexible Engagements: Sprints, Full Builds & Retainers",
       direct_email_label: "DIRECT EMAIL (CLICK TO COPY)",
       direct_li_label: "LINKEDIN PROFILE",
+      copy_btn: "Copy",
+      copy_btn_done: "Copied! ✓",
 
       form_lbl_name: "Your Name",
       form_lbl_email: "Business Email",
@@ -283,7 +284,7 @@
       footer_desc: "Senior Product Engineer & Technical Partner helping businesses launch and scale reliable digital products.",
       footer_copy: "© 2026 Eric Anthony. All rights reserved.",
       footer_sub: "Based in Jakarta, Indonesia · Serving Global Clients",
-      footer_recruiter_link: "Looking for technical CV & engineering portfolio? View Engineer CV →"
+      footer_recruiter_link: "Looking for technical CV & engineering portfolio? View Engineer CV"
     },
 
     id: {
@@ -299,14 +300,13 @@
       status_text: "Tersedia untuk Proyek Baru",
       drawer_footer: "Senior Product Engineer & Technical Partner yang membantu bisnis membangun aplikasi web andal dan sistem backend terukur.",
 
-      hero_badge: "SENIOR PRODUCT ENGINEER & TECHNICAL PARTNER",
       hero_title: 'Bangun dan kembangkan <span class="text-highlight">aplikasi web dan produk digital</span> yang andal.',
       hero_subtitle: 'Saya membantu founder dan perusahaan merancang, membangun, dan mengoptimalkan aplikasi web berkinerja tinggi, backend API, dan integrasi AI. Didukung 7+ tahun pengalaman senior engineering di GoPay, Halodoc, dan Noice.',
       hero_cta_primary: "Jadwalkan Konsultasi Proyek",
-      hero_cta_secondary: "Jelajahi Studi Kasus",
+      hero_cta_secondary: "Lihat Studi Kasus",
 
       hero_metrics_badge: "LAYANAN UTAMA",
-      hero_metrics_title: "apa yang bisa saya berikan untuk bisnis anda:",
+      hero_metrics_title: "Layanan yang Dapat Saya Berikan untuk Bisnis Anda",
 
       metric1_stat: "Web & Apps",
       metric1_tag: "Pengembangan Web",
@@ -315,7 +315,7 @@
 
       metric2_stat: "Payments",
       metric2_tag: "Integrasi Pembayaran",
-      metric2_title: "Alur Pembayaran & Transaksi Mulus",
+      metric2_title: "Alur Pembayaran & Transaksi Otomatis",
       metric2_desc: "Mengintegrasikan payment gateway lokal dan internasional (Kartu Kredit, QRIS, Transfer Bank, Apple Pay) dengan bukti transaksi otomatis agar checkout lancar dan penjualan meningkat.",
 
       metric3_stat: "AI & Cloud",
@@ -323,7 +323,7 @@
       metric3_title: "Otomasi AI & Efisiensi Biaya Cloud",
       metric3_desc: "Menerapkan asisten AI 24/7 untuk melayani calon pembeli secara otomatis dan menata ulang infrastruktur server cloud agar biaya bulanan lebih hemat dengan uptime tinggi.",
 
-      s1_eyebrow: "NILAI UNTUK BISNIS ANDA",
+      s1_eyebrow: "Keunggulan Bisnis",
       s1_heading: "Teknologi praktis yang berfokus pada kecepatan, efisiensi biaya, dan keandalan sistem.",
       s1_subtext: "Eksekusi teknis yang jelas tanpa kerumitan berlebih. Saya mengelola arsitektur, koding, dan deployment agar perangkat lunak Anda beroperasi stabil dan terukur.",
 
@@ -339,7 +339,7 @@
       val4_title: "Pengerjaan Cepat & Komunikasi Langsung",
       val4_text: "Tanpa perantara birokrasi atau rapat bertele-tele. Anda berkomunikasi langsung dengan senior builder yang mewujudkan kebutuhan Anda menjadi produk nyata sesuai jadwal yang disepakati.",
 
-      s2_eyebrow: "HASIL & STUDI KASUS KLIEN",
+      s2_eyebrow: "Studi Kasus Klien",
       s2_heading: "Proyek Nyata. Hasil Nyata untuk Klien.",
       s2_subtext: "Pelajari bagaimana para klien meningkatkan kepuasan pelanggan, mengotomatisasi pertanyaan prospek, dan memodernisasi sistem mereka.",
 
@@ -361,13 +361,13 @@
 
       c2_client: "GOTO FINANCIAL / GOPAY",
       c2_badge: "Melayani Jutaan Pengguna Aktif",
-      c2_title: "GoPay Insurance: Pembelian Asuransi Digital & Checkout 30% Lebih Cepat",
+      c2_title: "GoPay Insurance: Pembelian Asuransi Digital Instan & Checkout Lebih Cepat",
       c2_challenge: "GoPay membutuhkan sistem penerbitan polis instan dan pemrosesan langganan otomatis yang stabil untuk jutaan pengguna aplikasi aktif harian.",
       c2_solution: "Merancang alur transaksi backend yang aman, rekomendasi produk pintar, debit otomatis berkala, serta mempercepat waktu respon halaman checkout.",
-      c2_outcome: "Waktu loading checkout 30% lebih cepat, kenaikan pembelian asuransi sebesar 15-20%, dan kestabilan penuh tanpa gangguan transaksi.",
+      c2_outcome: "Mempercepat waktu muat layar checkout, mempermudah alur pembelian asuransi digital, dan menjaga kestabilan rilis sistem.",
       c2_tag1: "Engine Transaksi Fintech",
       c2_tag2: "Langganan Otomatis",
-      c2_tag3: "Checkout 30% Lebih Cepat",
+      c2_tag3: "Respon Checkout Lebih Cepat",
       c2_tag4: "Stabilitas Tinggi",
 
       c3_client: "SINARMAS GROUP / 1ENGAGE",
@@ -386,7 +386,7 @@
       c4_title: "Optics POS: Menyelamatkan Sistem Kasir Toko & Pelatihan Tim",
       c4_challenge: "Pemilik toko optik ditinggalkan oleh pengembang sebelumnya dengan aplikasi kasir yang rusak dan belum selesai, memaksa staf kembali mencatat resep kacamata pelanggan secara manual di kertas.",
       c4_solution: "Mengambil alih proyek secara penuh untuk memperbaiki seluruh error sistem kasir, menambahkan fitur pencarian pintar untuk riwayat resep kacamata, serta memberikan pelatihan langsung bagi seluruh staf toko.",
-      c4_outcome: "Waktu transaksi kasir dan pencarian data resep terpangkas hingga lebih dari 50%, meniadakan pencatatan kertas, dan memberi ketenangan pikiran bagi pemilik bisnis dengan dukungan teknis yang selalu siap membantu.",
+      c4_outcome: "Mempercepat transaksi kasir dan pencarian riwayat resep, meniadakan pencatatan kertas, serta menyediakan dukungan teknis yang responsif bagi tim toko.",
       c4_tag1: "Perbaikan Sistem (Rescue)",
       c4_tag2: "Pelatihan Langsung Staf",
       c4_tag3: "Pencarian Resep Pintar",
@@ -397,7 +397,7 @@
       c5_title: "Niosoapp: Backend Super-App Transportasi, Pesan Antar & Logistik",
       c5_challenge: "Startup on-demand membutuhkan sistem terpusat yang menghubungkan pengguna, pengemudi, restoran, dan admin secara live di 4 aplikasi mobile.",
       c5_solution: "Membangun sistem backend terpusat real-time, pelacakan armada GPS live, dan notifikasi instan di seluruh ekosistem aplikasi.",
-      c5_outcome: "Seluruh rangkaian 4 aplikasi berhasil dirilis ke publik dan memproses ribuan perjalanan serta pengiriman harian dengan lancar.",
+      c5_outcome: "Seluruh rangkaian 4 aplikasi berhasil dirilis ke publik dan memproses perjalanan serta pengiriman harian dengan lancar.",
       c5_tag1: "Sistem Terpusat Real-Time",
       c5_tag2: "Pelacakan GPS Live",
       c5_tag3: "Ekosistem Multi-Aplikasi",
@@ -416,12 +416,12 @@
       m3_desc: "Modernisasi sistem administrasi kesehatan korporat, menghadirkan portal berkinerja tinggi bagi klien enterprise Halodoc.",
 
       m4_tag: "STREAMING AUDIO",
-      m4_title: "Noice Platform (Hemat Server ~80%)",
-      m4_desc: "Restrukturisasi alur data platform audio streaming Noice, berhasil memangkas biaya server hosting bulanan hingga ~80%.",
+      m4_title: "Noice Platform (Optimasi Biaya Server)",
+      m4_desc: "Menata ulang alur data dan caching untuk platform audio streaming Noice sehingga menekan biaya server hosting bulanan.",
 
-      s3_eyebrow: "LAYANAN UNTUK BISNIS ANDA",
+      s3_eyebrow: "Layanan",
       s3_heading: "Solusi Teknologi Lengkap untuk Bisnis Anda",
-      s3_subtext: "Baik untuk membangun produk baru dari awal, menambah otomatisasi, maupun memperbaiki sistem yang lambat, berikut solusi yang dapat saya berikan:",
+      s3_subtext: "Saya membangun produk web baru, menambahkan otomatisasi alur kerja, dan mengoptimalkan sistem yang sudah berjalan.",
 
       srv1_title: "Pengembangan Web App & SaaS Kustom",
       srv1_text: "Luncurkan aplikasi web kustom, portal pelanggan, atau platform langganan bisnis Anda. Lengkap dengan desain modern, login pelanggan yang aman, pembayaran otomatis, dan dashboard admin yang mudah dikelola tim Anda.",
@@ -447,7 +447,7 @@
       srv4_i2: "Loading Layar Lebih Cepat untuk Kenyamanan Pengguna",
       srv4_i3: "Perbaikan Tanpa Downtime dan Tanpa Gangguan Pengguna",
 
-      price_eyebrow: "PILIHAN KERJA SAMA",
+      price_eyebrow: "Pilihan Kerja Sama",
       price_heading: "Skema Kerja Sama yang Jelas & Fleksibel",
       price_subtext: "Pengerjaan per milestone yang terarah, komunikasi langsung, dan kepemilikan 100% atas seluruh kode serta aset digital Anda.",
       price1_badge: "FOCUSED SPRINT",
@@ -458,7 +458,7 @@
       price1_f2: "✓ Preview staging langsung yang bisa Anda coba",
       price1_f3: "✓ Panduan lengkap & serah terima tuntas",
 
-      price2_badge: "PALING DIMINATI",
+      price2_badge: "PEMBANGUNAN PENUH",
       price2_title: "Pengembangan Produk Lengkap (0-to-1)",
       price2_floor: "Sesuai Lingkup Proyek",
       price2_desc: "Kami mewujudkan ide produk Anda dari nol hingga menjadi platform live yang siap dipakai. Mencakup desain, pembuatan sistem, integrasi pembayaran, hingga peluncuran dalam tahapan yang rapi.",
@@ -482,49 +482,49 @@
       c4_role: "Penyelamatan & Build Sistem",
       c4_scope: "POS + AI",
 
-      ent_eyebrow: "PENGALAMAN ENTERPRISE",
+      ent_eyebrow: "Pengalaman Enterprise",
       ent_heading: "Pengalaman Nyata Membangun Platform Berskala Besar",
       ent_c1_title: "Asuransi Digital & Checkout Cepat",
-      ent_c1_desc: "Mempercepat waktu respon checkout sebesar 30% dan mendorong konversi pembelian 15-20% pada produk asuransi GoPay.",
+      ent_c1_desc: "Mempercepat waktu respon checkout dan menyederhanakan alur pembelian asuransi digital untuk pengguna GoPay.",
       ent_c2_title: "Penghematan Biaya Hosting & Server",
-      ent_c2_desc: "Menata ulang alur data platform streaming audio Noice, memangkas biaya server bulanan hingga ~80%.",
+      ent_c2_desc: "Menata ulang alur data platform streaming audio Noice untuk menurunkan biaya server hosting bulanan.",
       ent_c3_title: "Portal Kesehatan Korporat B2B",
       ent_c3_desc: "Membangun portal administrasi kesehatan korporat yang cepat dan stabil bagi klien enterprise Halodoc B2B.",
       ent_c4_title: "Marketplace Kreator & Belanja Mobile",
       ent_c4_desc: "Membangun sistem marketplace influencer Socialbread dan sistem transaksi belanja retail mobile Splitoff.",
 
-      proc_eyebrow: "PROSES KERJA",
+      proc_eyebrow: "Proses Kerja",
       proc_heading: "4 Langkah Mudah dari Konsep hingga Peluncuran",
-      proc_subtext: "Komunikasi transparan, update berkala dalam bahasa yang mudah dipahami, dan bebas kerumitan teknis.",
-      proc1_title: "1. Diskusi Sasaran & Kebutuhan",
+      proc_subtext: "Komunikasi jelas, demo progres berkala, dan dokumentasi serah terima yang lengkap.",
+      proc1_title: "Diskusi Sasaran & Kebutuhan",
       proc1_text: "Kita mendiskusikan tujuan bisnis Anda, siapa pelanggan Anda, dan memprioritaskan fitur-fitur esensial agar produk dapat diluncurkan tepat waktu dan hemat biaya.",
-      proc2_title: "2. Pengerjaan & Preview Langsung",
+      proc2_title: "Pengerjaan & Preview Langsung",
       proc2_text: "Sistem dibangun dalam tahapan terarah. Anda mendapatkan tautan preview live untuk mencoba fitur yang sudah selesai, didukung laporan progres berkala yang mudah dipahami.",
-      proc3_title: "3. Pengujian Nyata & Pelatihan Tim",
+      proc3_title: "Pengujian Nyata & Pelatihan Tim",
       proc3_text: "Kita menguji alur pembayaran dan transaksi secara ketat, lalu saya mendampingi tim Anda memahami cara mengelola dan mengoperasikan sistem dengan mudah.",
-      proc4_title: "4. Peluncuran Mulus & Dukungan",
-      proc4_text: "Sistem diluncurkan ke publik, seluruh akses dan akun diserahterimakan penuh, serta didampingi dukungan paska-rilis agar Anda merasa tenang.",
+      proc4_title: "Peluncuran Mulus & Dukungan",
+      proc4_text: "Sistem diluncurkan ke publik, seluruh akses dan akun diserahterimakan penuh, serta didukung pemeliharaan paska-rilis.",
 
-      s4_eyebrow: "REKAM JEJAK TERPERCAYA",
-      s4_heading: "Dipercaya oleh Perusahaan Terkemuka & Bisnis Berkembang",
+      s4_eyebrow: "Rekam Jejak",
+      s4_heading: "Perusahaan & Tim yang Pernah Saya Tangani",
       s4_subtext: "Lebih dari 7 tahun pengalaman senior engineering menghadirkan software handal bagi perusahaan teknologi, konglomerasi, dan brand global di Asia Tenggara.",
 
       acad_tag: "LATAR BELAKANG AKADEMIK & KARIER",
       acad_title: "Sarjana Sistem Informasi, Universitas Tarumanagara",
-      acad_desc: "Berkarier profesional di bidang software engineering sejak 2018 beriringan dengan studi universitas (lulus 2024 dari Universitas Tarumanagara dengan publikasi ilmiah di jurnal JIKSI), setelah menyelesaikan pelatihan engineering intensif di Purwadhika Startup & Coding School.",
+      acad_desc: "Saya menyelesaikan pelatihan web engineering intensif di Purwadhika Startup & Coding School. Sejak 2018, saya berkarier di bidang software engineering beriringan dengan studi universitas. Pada 2024, saya lulus dari Universitas Tarumanagara dengan publikasi ilmiah di jurnal JIKSI.",
 
       tech_cv_tag: "REKAM JEJAK TEKNIS & PORTOFOLIO ENGINEERING",
       tech_cv_title: "Mencari Demo Teknis Koding & CV Software Engineer?",
-      tech_cv_desc: "Jelajahi portofolio engineering saya yang lengkap dengan terminal interaktif, visualisasi WebGL, dan arsitektur backend microservices.",
-      tech_cv_btn: "Buka Portofolio Engineer →",
+      tech_cv_desc: "Lihat portofolio engineering saya yang berisi terminal interaktif, visualisasi WebGL, dan diagram arsitektur backend.",
+      tech_cv_btn: "Lihat Portofolio Engineer",
 
       proc1_step: "LANGKAH 01",
       proc2_step: "LANGKAH 02",
       proc3_step: "LANGKAH 03",
       proc4_step: "LANGKAH 04",
 
-      faq_eyebrow: "PERTANYAAN UMUM",
-      faq_heading: "Hal yang Perlu Anda Ketahui Sebelum Memulai Kerja Sama",
+      faq_eyebrow: "Pertanyaan Umum",
+      faq_heading: "Kepemilikan Kode & Kerahasiaan",
       faq_subtext: "Transparansi penuh mengenai kepemilikan kode, kerahasiaan NDA, hingga alur pengerjaan.",
       faq1_q: "Siapa pemilik hak kekayaan intelektual dan kode sumber?",
       faq1_a: "Anda memiliki 100% seluruh hak kekayaan intelektual (IP), repositori kode sumber, dan akses server setelah serah terima selesai. Tanpa biaya lisensi tersembunyi atau keterikatan sepihak.",
@@ -533,15 +533,17 @@
 
       tz_title: "ZONA WAKTU BASIS: JAKARTA (WIB / UTC+7)",
       tz_status_live: "Jam Kerja Aktif",
-      tz_overlap_note: "Berbasis di Jakarta (WIB / UTC+7). Fleksibel dan terbuka untuk penyesuaian jadwal rapat koordinasi lintas zona waktu internasional (US, Eropa, APAC) sesuai kesepakatan bersama.",
+      tz_overlap_note: "Saya berbasis di Jakarta (WIB / UTC+7) dan dapat menyesuaikan jadwal rapat lintas zona waktu US, Eropa, dan APAC.",
 
-      cform_eyebrow: "MARI BERKONSULTASI",
+      cform_eyebrow: "Konsultasi",
       cform_title: "Siap membangun atau mengembangkan produk digital Anda?",
       cform_desc: "Ceritakan apa yang ingin Anda bangun atau perbaiki, dan mari diskusikan solusi paling efisien dan hemat biaya untuk mewujudkannya.",
       trust_timezone: "Zona Waktu Fleksibel: Siap Kolaborasi Klien Indonesia & Global",
       trust_flexible: "Skala Fleksibel: Dari Modul MVP Terarah hingga Arsitektur Enterprise",
       direct_email_label: "EMAIL LANGSUNG (KLIK UNTUK SALIN)",
       direct_li_label: "PROFIL LINKEDIN",
+      copy_btn: "Salin",
+      copy_btn_done: "Tersalin! ✓",
 
       form_lbl_name: "Nama Lengkap Anda",
       form_lbl_email: "Email Bisnis / Perusahaan",
@@ -557,9 +559,9 @@
       btn_success: "Pesan Berhasil Terkirim!",
 
       footer_desc: "Senior Product Engineer & Technical Partner yang membantu bisnis meluncurkan dan mengembangkan produk digital yang andal.",
-      footer_copy: "© 2026 Eric Anthony. All rights reserved.",
+      footer_copy: "© 2026 Eric Anthony. Hak cipta dilindungi.",
       footer_sub: "Berbasis di Jakarta, Indonesia · Melayani Klien Global",
-      footer_recruiter_link: "Mencari CV teknis koding & rekam jejak engineer? Lihat Portofolio Developer →"
+      footer_recruiter_link: "Mencari CV teknis koding & rekam jejak engineer? Lihat Portofolio Developer"
     }
   };
 
@@ -615,14 +617,14 @@
     const detailsInput = document.getElementById('projectDetails');
 
     if (nameInput) {
-      nameInput.placeholder = lang === 'id' ? 'misal: Budi Santoso' : 'e.g. Sarah Jenkins';
+      nameInput.placeholder = lang === 'id' ? 'Nama lengkap' : 'Full name';
     }
     if (emailInput) {
-      emailInput.placeholder = lang === 'id' ? 'budi@brandkamu.com' : 'sarah@company.com';
+      emailInput.placeholder = lang === 'id' ? 'nama@perusahaan.com' : 'name@company.com';
     }
     if (detailsInput) {
       detailsInput.placeholder = lang === 'id' 
-        ? 'Jelaskan secara singkat apa yang ingin kamu bangun, target waktu, atau tujuan bisnis kamu...' 
+        ? 'Jelaskan secara singkat apa yang ingin Anda bangun, target waktu, atau tujuan bisnis Anda...' 
         : 'Tell me briefly about what you are looking to build, desired timeline, or key objectives...';
     }
 
@@ -639,23 +641,23 @@
     if (lang === 'id') {
       document.title = 'Eric Anthony | Senior Product Engineer & Technical Partner';
       if (canonicalLink) canonicalLink.setAttribute('href', 'https://ericanthonywu.github.io/?lang=id');
-      if (metaDesc) metaDesc.setAttribute('content', 'Membantu founder dan pemilik bisnis membangun aplikasi web yang andal, mengotomatisasi operasional, dan meluncurkan produk digital tanpa kerumitan teknis.');
+      if (metaDesc) metaDesc.setAttribute('content', 'Membantu founder dan pemilik bisnis membangun aplikasi web yang andal, mengotomatisasi operasional, dan meluncurkan produk digital dengan target yang jelas.');
       if (metaKeywords) metaKeywords.setAttribute('content', 'Eric Anthony, Senior Product Engineer, Technical Partner, Jasa Pembuatan Website, Jasa Aplikasi Web, Fullstack Developer Indonesia, GoPay, 1Engage, Startup Indonesia');
       if (ogTitle) ogTitle.setAttribute('content', 'Eric Anthony | Senior Product Engineer & Technical Partner');
-      if (ogDesc) ogDesc.setAttribute('content', 'Wujudkan ide Anda menjadi produk digital yang andal, berjalan lancar, dan siap berkembang bersama bisnis Anda.');
+      if (ogDesc) ogDesc.setAttribute('content', 'Membangun aplikasi web kustom, integrasi pembayaran, dan otomasi alur kerja AI untuk founder dan bisnis.');
       if (ogLocale) ogLocale.setAttribute('content', 'id_ID');
       if (twitterTitle) twitterTitle.setAttribute('content', 'Eric Anthony | Senior Product Engineer & Technical Partner');
-      if (twitterDesc) twitterDesc.setAttribute('content', 'Wujudkan ide Anda menjadi produk digital yang andal, berjalan lancar, dan siap berkembang bersama bisnis Anda.');
+      if (twitterDesc) twitterDesc.setAttribute('content', 'Membangun aplikasi web kustom, integrasi pembayaran, dan otomasi alur kerja AI untuk founder dan bisnis.');
     } else {
       document.title = 'Eric Anthony | Senior Product Engineer & Technical Partner';
       if (canonicalLink) canonicalLink.setAttribute('href', 'https://ericanthonywu.github.io/?lang=en');
-      if (metaDesc) metaDesc.setAttribute('content', 'I help founders and businesses build reliable web apps, automate repetitive workflows, and launch digital products without technical headaches.');
+      if (metaDesc) metaDesc.setAttribute('content', 'I help founders and businesses build reliable web apps, automate repetitive workflows, and launch digital products with clear milestones and direct engineering support.');
       if (metaKeywords) metaKeywords.setAttribute('content', 'Eric Anthony, Senior Product Engineer, Technical Partner, Web App Developer, SaaS Development, AI Automation, Fullstack Developer, GoPay, 1Engage, Jakarta, Remote');
       if (ogTitle) ogTitle.setAttribute('content', 'Eric Anthony | Senior Product Engineer & Technical Partner');
-      if (ogDesc) ogDesc.setAttribute('content', 'Turn your ideas into reliable digital products that run smoothly and scale with your business.');
+      if (ogDesc) ogDesc.setAttribute('content', 'I build custom web applications, payment integrations, and AI workflow automations for founders and businesses.');
       if (ogLocale) ogLocale.setAttribute('content', 'en_US');
       if (twitterTitle) twitterTitle.setAttribute('content', 'Eric Anthony | Senior Product Engineer & Technical Partner');
-      if (twitterDesc) twitterDesc.setAttribute('content', 'Turn your ideas into reliable digital products that run smoothly and scale with your business.');
+      if (twitterDesc) twitterDesc.setAttribute('content', 'I build custom web applications, payment integrations, and AI workflow automations for founders and businesses.');
     }
   }
 
@@ -761,7 +763,7 @@
 
         if (result.success) {
           status.textContent = currentLang === 'id' 
-            ? 'Terima kasih! Pesan kamu telah terkirim langsung ke email saya. Saya akan follow up secepatnya.' 
+            ? 'Terima kasih! Pesan Anda telah terkirim langsung ke email saya. Saya akan menindaklanjuti secepatnya.' 
             : 'Thank you! Your inquiry has been sent directly to my email. I will follow up shortly.';
           status.className = 'form-status is-success';
           form.reset();
@@ -783,7 +785,7 @@
         window.location.href = `mailto:ericanthonywu89@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
 
         status.textContent = currentLang === 'id' 
-          ? 'Membuka aplikasi email kamu untuk mengirimkan pesan...' 
+          ? 'Membuka aplikasi email Anda untuk mengirimkan pesan...' 
           : 'Opening your email client to send message...';
         status.className = 'form-status is-success';
 
@@ -810,13 +812,13 @@
       e.preventDefault();
       const email = 'ericanthonywu89@gmail.com';
       navigator.clipboard.writeText(email).then(() => {
-        copyBtn.textContent = 'Copied! ✓';
+        copyBtn.textContent = (translations[currentLang] && translations[currentLang].copy_btn_done) || 'Copied! ✓';
         copyBtn.style.background = '#059669';
         copyBtn.style.color = '#ffffff';
         copyBtn.style.borderColor = '#059669';
 
         setTimeout(() => {
-          copyBtn.textContent = 'Copy';
+          copyBtn.textContent = (translations[currentLang] && translations[currentLang].copy_btn) || 'Copy';
           copyBtn.style.background = '';
           copyBtn.style.color = '';
           copyBtn.style.borderColor = '';
