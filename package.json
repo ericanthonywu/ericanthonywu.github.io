@@ -1,18 +1,16 @@
 {
-  "name": "ericanthony-portfolio-v2",
-  "version": "2.0.0",
-  "description": "Eric Anthony | Senior Product Engineer & Technical Partner",
+  "name": "ericanthony-consulting-site",
+  "version": "2.3.0",
+  "description": "Eric Anthony | Custom Web Apps, SaaS & AI Automation Engineer",
   "scripts": {
-    "dev": "python3 -m http.server 8081",
-    "test": "npx playwright test"
+    "dev": "python3 -m http.server 8081"
   },
   "keywords": [
-    "portfolio",
-    "backend",
-    "distributed-systems",
-    "go",
-    "nodejs",
-    "java"
+    "custom-web-apps",
+    "saas-development",
+    "ai-workflow-automation",
+    "payment-integration",
+    "technical-consulting"
   ],
   "author": "Eric Anthony",
   "license": "MIT"

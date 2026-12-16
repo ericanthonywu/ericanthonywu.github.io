@@ -3,52 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Primary Meta Tags -->
-  <title>Eric Anthony | Senior Product Engineer &amp; Technical Partner</title>
-  <meta name="title" content="Eric Anthony | Senior Product Engineer &amp; Technical Partner">
-  <meta name="description" content="I help founders and businesses build reliable web apps, automate repetitive workflows, and launch digital products with clear milestones and direct engineering support.">
-  <meta name="keywords" content="Eric Anthony, Senior Product Engineer, Technical Partner, Web App Developer, SaaS Development, AI Automation, Fullstack Developer, GoPay, 1Engage, Jakarta, Remote">
+  <title>Eric Anthony | Custom Web Apps, SaaS &amp; AI Automation Engineer</title>
+  <meta name="title" content="Eric Anthony | Custom Web Apps, SaaS &amp; AI Automation Engineer">
+  <meta name="description" content="I work directly with founders and business teams to build custom web apps, multi-currency and QRIS payment checkouts, and 24/7 AI workflow automations.">
+  <meta name="keywords" content="Eric Anthony, Custom Web App Developer, SaaS Development, AI Workflow Automation, Payment Gateway Integration, Stripe, QRIS, System Rescue, Senior Product Engineer, Jakarta, Remote">
   <meta name="author" content="Eric Anthony">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="googlebot" content="index, follow">
-  
-  <!-- Canonical & Multilingual Hreflang Alternates -->
+
   <link rel="canonical" href="https://ericanthonywu.github.io/">
-  <link rel="alternate" hreflang="en" href="https://ericanthonywu.github.io/?lang=en">
-  <link rel="alternate" hreflang="id" href="https://ericanthonywu.github.io/?lang=id">
+  <link rel="alternate" hreflang="en" href="https://ericanthonywu.github.io/">
+  <link rel="alternate" hreflang="id" href="https://ericanthonywu.github.io/id/">
   <link rel="alternate" hreflang="x-default" href="https://ericanthonywu.github.io/">
 
-  <!-- Geo & Regional Meta Tags (Jakarta, Indonesia & Global) -->
   <meta name="geo.region" content="ID-JK">
   <meta name="geo.placename" content="Jakarta, Indonesia">
   <meta name="geo.position" content="-6.2088;106.8456">
   <meta name="ICBM" content="-6.2088, 106.8456">
 
-  <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Eric Anthony | Senior Product Engineer">
+  <meta property="og:site_name" content="Eric Anthony | Custom Web Apps, SaaS &amp; AI Automation">
   <meta property="og:url" content="https://ericanthonywu.github.io/">
-  <meta property="og:title" content="Eric Anthony | Senior Product Engineer &amp; Technical Partner">
-  <meta property="og:description" content="I build custom web applications, payment integrations, and AI workflow automations for founders and businesses.">
+  <meta property="og:title" content="Eric Anthony | Custom Web Apps, SaaS &amp; AI Automation Engineer">
+  <meta property="og:description" content="Direct senior engineering for custom web applications, Stripe and QRIS payment checkouts, 24/7 AI assistants, and cloud server optimization.">
   <meta property="og:image" content="https://ericanthonywu.github.io/icons/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Eric Anthony | Senior Product Engineer &amp; Technical Partner">
+  <meta property="og:image:alt" content="Eric Anthony: Custom Web Apps, SaaS &amp; AI Workflow Automation">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="id_ID">
 
-  <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://ericanthonywu.github.io/">
-  <meta name="twitter:title" content="Eric Anthony | Senior Product Engineer &amp; Technical Partner">
-  <meta name="twitter:description" content="I build custom web applications, payment integrations, and AI workflow automations for founders and businesses.">
+  <meta name="twitter:title" content="Eric Anthony | Custom Web Apps, SaaS &amp; AI Automation Engineer">
+  <meta name="twitter:description" content="Direct senior engineering for custom web applications, Stripe and QRIS payment checkouts, 24/7 AI assistants, and cloud server optimization.">
   <meta name="twitter:image" content="https://ericanthonywu.github.io/icons/og-image.png">
-  <meta name="twitter:image:alt" content="Eric Anthony | Senior Product Engineer &amp; Technical Partner">
+  <meta name="twitter:image:alt" content="Eric Anthony: Custom Web Apps, SaaS &amp; AI Workflow Automation">
 
-  <!-- PWA & Mobile Web Capabilities -->
   <link rel="manifest" href="/manifest.json">
   <link rel="icon" href="/icons/icon-72x72.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/icons/icon-192x192.svg">
+  <link rel="icon" href="/icons/icon-192x192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <meta name="theme-color" content="#ffffff">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -56,37 +51,19 @@
   <meta name="apple-mobile-web-app-title" content="Eric Anthony">
   <meta name="format-detection" content="telephone=no">
 
-  <!-- Typography: Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=2.2">
+  <link rel="stylesheet" href="/styles.css?v=2.3">
 
   <script>
+    // Redirect legacy ?lang=id bookmarks to the static /id/ page
     (function () {
-      var d = document.documentElement;
-      d.classList.add('js');
-      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-      if (!location.hash) window.scrollTo(0, 0);
-
-      // Instant Localized SEO Pre-render for crawlers & browsers
       try {
         var params = new URLSearchParams(window.location.search);
-        var lang = params.get('lang') || localStorage.getItem('ea_lang') || 'en';
-        if (lang === 'id') {
-          d.lang = 'id';
-          document.title = 'Eric Anthony | Senior Product Engineer & Technical Partner';
-          var mDesc = document.querySelector('meta[name="description"]');
-          if (mDesc) mDesc.setAttribute('content', 'Membantu founder dan pemilik bisnis membangun aplikasi web yang andal, mengotomatisasi operasional, dan meluncurkan produk digital dengan target yang jelas.');
-          var ogT = document.querySelector('meta[property="og:title"]');
-          if (ogT) ogT.setAttribute('content', 'Eric Anthony | Senior Product Engineer & Technical Partner');
-          var ogD = document.querySelector('meta[property="og:description"]');
-          if (ogD) ogD.setAttribute('content', 'Membangun aplikasi web kustom, integrasi pembayaran, dan otomasi alur kerja AI untuk founder dan bisnis.');
-          var ogL = document.querySelector('meta[property="og:locale"]');
-          if (ogL) ogL.setAttribute('content', 'id_ID');
-          var canon = document.querySelector('link[rel="canonical"]');
-          if (canon) canon.setAttribute('href', 'https://ericanthonywu.github.io/?lang=id');
+        if (params.get('lang') === 'id') {
+          window.location.replace('/id/' + (window.location.hash || ''));
         }
       } catch (e) {}
     })();
@@ -94,45 +71,42 @@
 </head>
 
 <body>
-  <!-- Accessibility Skip Link -->
-  <a href="#main-content" class="skip-link" data-i18n="skip_link">Skip to main content</a>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Executive Navigation Bar -->
   <header class="header" id="header">
     <div class="header__container">
       <a href="#hero" class="brand" aria-label="Eric Anthony Home">
         <div class="brand__logo">EA</div>
         <div class="brand__info">
           <span class="brand__name">ERIC ANTHONY</span>
-          <span class="brand__role" data-i18n="brand_role">SENIOR PRODUCT ENGINEER &amp; TECHNICAL PARTNER</span>
+          <span class="brand__role">Senior Product Engineer &amp; Technical Partner</span>
         </div>
       </a>
 
-      <nav class="nav" id="mainNav" aria-label="Primary Navigation">
+      <nav class="nav" id="mainNav" aria-label="Primary navigation">
         <ul class="nav__list">
-          <li><a href="#results" class="nav__link" data-i18n="nav_results">Why Work With Me</a></li>
-          <li><a href="#case-studies" class="nav__link" data-i18n="nav_cases">Case Studies</a></li>
-          <li><a href="#capabilities" class="nav__link" data-i18n="nav_capabilities">Services</a></li>
-          <li><a href="#process" class="nav__link" data-i18n="nav_process">Process</a></li>
-          <li><a href="#track-record" class="nav__link" data-i18n="nav_track">Track Record</a></li>
-          <li><a href="#contact" class="btn btn--header" data-i18n="nav_cta">Schedule Consultation</a></li>
+          <li><a href="#results" class="nav__link">Why Work With Me</a></li>
+          <li><a href="#case-studies" class="nav__link">Case Studies</a></li>
+          <li><a href="#capabilities" class="nav__link">Services</a></li>
+          <li><a href="#process" class="nav__link">Process</a></li>
+          <li><a href="#track-record" class="nav__link">Track Record</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+          <li><a href="#contact" class="btn btn--header">Request Consultation</a></li>
         </ul>
       </nav>
 
-      <!-- Language Switcher (EN | ID) -->
       <div class="header__right-group">
         <div class="lang-switch" role="group" aria-label="Language switcher">
-          <button class="lang-btn is-active" data-lang="en" aria-label="Switch to English">EN</button>
-          <span class="lang-divider">/</span>
-          <button class="lang-btn" data-lang="id" aria-label="Ganti ke Bahasa Indonesia">ID</button>
+          <a href="/" class="lang-btn is-active" data-lang="en" aria-current="page" aria-label="English (current language)">EN</a>
+          <a href="/id/" class="lang-btn" data-lang="id" hreflang="id" aria-label="Switch to Bahasa Indonesia">ID</a>
         </div>
 
         <div class="header__availability">
           <span class="status-beacon"></span>
-          <span data-i18n="status_text">Available for New Projects</span>
+          <span>Available for Client Projects</span>
         </div>
 
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle mobile navigation menu" aria-expanded="false">
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
           <span class="nav-toggle__bar"></span>
           <span class="nav-toggle__bar"></span>
           <span class="nav-toggle__bar"></span>
@@ -141,748 +115,755 @@
     </div>
   </header>
 
-  <!-- Mobile Drawer Menu -->
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <div class="mobile-drawer__content">
-      <div class="mobile-drawer__lang">
-        <span class="lang-label">BAHASA / LANGUAGE:</span>
-        <div class="mobile-lang-buttons">
-          <button class="mobile-lang-btn is-active" data-lang="en">English (EN)</button>
-          <button class="mobile-lang-btn" data-lang="id">Bahasa Indonesia (ID)</button>
+      <div>
+        <div class="mobile-drawer__lang">
+          <span class="lang-label">Language / Bahasa</span>
+          <div class="mobile-lang-buttons">
+            <a href="/" class="mobile-lang-btn is-active" data-lang="en" aria-current="page">English (EN)</a>
+            <a href="/id/" class="mobile-lang-btn" data-lang="id" hreflang="id">Bahasa Indonesia (ID)</a>
+          </div>
         </div>
+        <ul class="mobile-drawer__list">
+          <li><a href="#results" class="mobile-drawer__link">Why Work With Me</a></li>
+          <li><a href="#case-studies" class="mobile-drawer__link">Case Studies</a></li>
+          <li><a href="#capabilities" class="mobile-drawer__link">Services</a></li>
+          <li><a href="#process" class="mobile-drawer__link">Process</a></li>
+          <li><a href="#track-record" class="mobile-drawer__link">Track Record</a></li>
+          <li><a href="#faq" class="mobile-drawer__link">FAQ</a></li>
+          <li>
+            <a href="https://ericanthonywu.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="mobile-drawer__link">
+              <span>Engineer CV</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </li>
+          <li><a href="#contact" class="mobile-drawer__link mobile-drawer__link--cta">Request Consultation</a></li>
+        </ul>
       </div>
-      <ul class="mobile-drawer__list">
-        <li><a href="#results" class="mobile-drawer__link" data-i18n="nav_results">Why Work With Me</a></li>
-        <li><a href="#case-studies" class="mobile-drawer__link" data-i18n="nav_cases">Case Studies</a></li>
-        <li><a href="#capabilities" class="mobile-drawer__link" data-i18n="nav_capabilities">Services</a></li>
-        <li><a href="#process" class="mobile-drawer__link" data-i18n="nav_process">Process</a></li>
-        <li><a href="#track-record" class="mobile-drawer__link" data-i18n="nav_track">Track Record</a></li>
-        <li><a href="https://ericanthonywu.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="mobile-drawer__link mobile-drawer__link--tech" data-i18n="nav_tech_cv">Engineer CV ↗</a></li>
-        <li><a href="#contact" class="mobile-drawer__link mobile-drawer__link--cta" data-i18n="nav_cta">Schedule Consultation</a></li>
-      </ul>
       <div class="mobile-drawer__footer">
-        <p data-i18n="drawer_footer">Senior Product Engineer &amp; Technical Partner helping companies build reliable web applications and scalable backend systems.</p>
+        <p>Senior Product Engineer &amp; Technical Partner building custom web applications, payment checkouts, and AI workflow automations.</p>
       </div>
     </div>
   </div>
 
-  <!-- Main Content -->
   <main id="main-content">
-
-    <!-- Hero Section: Realistic Outcome Statement -->
     <section class="hero" id="hero">
       <div class="hero-canvas-wrap">
         <canvas id="ambientCanvas"></canvas>
       </div>
       <div class="container hero__container">
-        
-        <!-- Headline -->
-        <h1 class="hero__title" data-i18n="hero_title">
-          Build and scale <span class="text-highlight">reliable web applications</span> and digital products.
+        <h1 class="hero__title">
+          Build and scale <span class="text-highlight">custom web apps, payment flows,</span> and AI automations.
         </h1>
 
-        <!-- Subtext / Introduction -->
-        <p class="hero__subtitle" data-i18n="hero_subtitle">
-          I partner with founders and engineering teams to design, build, and optimize high-performance web platforms, backend APIs, and AI integrations. Backed by 7+ years of senior engineering experience with GoPay, Halodoc, and Noice.
+        <p class="hero__subtitle">
+          I work directly with founders and product teams to design, build, and speed up web platforms, backend APIs, and 24/7 AI assistants. Backed by over 7 years of senior engineering experience across GoPay, Halodoc, Noice, and 1Engage.
         </p>
 
-        <!-- CTA Group -->
         <div class="hero__cta-group">
           <a href="#contact" class="btn btn--primary btn--large btn-magnetic">
-            <span data-i18n="hero_cta_primary">Schedule Project Consultation</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
+            <span>Request Project Consultation</span>
           </a>
           <a href="#case-studies" class="btn btn--secondary btn--large btn-magnetic">
-            <span data-i18n="hero_cta_secondary">View Case Studies</span>
+            <span>View Case Studies</span>
           </a>
         </div>
 
-        <!-- 3 Executive Deliverable Cards Header & Grid -->
         <div class="hero__metrics-header">
-          <span class="hero__metrics-badge" data-i18n="hero_metrics_badge">CORE DELIVERABLES</span>
-          <h2 class="hero__metrics-title" data-i18n="hero_metrics_title">What I Can Deliver for Your Business</h2>
+          <span class="hero__metrics-eyebrow">Core Deliverables</span>
+          <h2 class="hero__metrics-title">Core Engineering Deliverables for Your Business</h2>
         </div>
 
         <div class="hero__metrics-grid">
-          
           <div class="metric-box">
             <div class="metric-box__header">
-              <div class="metric-box__stat metric-box__stat--blue" data-i18n="metric1_stat">Web &amp; Apps</div>
-              <span class="metric-box__tag" data-i18n="metric1_tag">Full-Stack Engineering</span>
+              <div class="metric-box__stat metric-box__stat--blue">Web &amp; Apps</div>
+              <span class="metric-box__tag">Full-Stack Build</span>
             </div>
-            <h3 class="metric-box__title" data-i18n="metric1_title">Custom Web Applications &amp; MVPs</h3>
-            <p class="metric-box__desc" data-i18n="metric1_desc">
-              Design and build fast, responsive web platforms and client portals with clean architecture, ready to launch quickly and scale without technical debt.
+            <h3 class="metric-box__title">Custom Web Applications &amp; SaaS MVPs</h3>
+            <p class="metric-box__desc">
+              I design and ship responsive web applications, customer portals, and admin dashboards with clean code that your team can extend as you grow.
             </p>
           </div>
 
           <div class="metric-box">
             <div class="metric-box__header">
-              <div class="metric-box__stat metric-box__stat--green" data-i18n="metric2_stat">Payments</div>
-              <span class="metric-box__tag" data-i18n="metric2_tag">Checkout &amp; Revenue</span>
+              <div class="metric-box__stat metric-box__stat--green">Payments</div>
+              <span class="metric-box__tag">Checkout &amp; Billing</span>
             </div>
-            <h3 class="metric-box__title" data-i18n="metric2_title">Automated Payment &amp; Checkout Flows</h3>
-            <p class="metric-box__desc" data-i18n="metric2_desc">
-              Integrate local and global payment gateways (Credit Cards, QRIS, Bank Transfers, Apple Pay) with automated invoicing to eliminate checkout friction and boost sales.
+            <h3 class="metric-box__title">Automated Payment &amp; Checkout Flows</h3>
+            <p class="metric-box__desc">
+              I integrate Stripe, Apple Pay, credit cards, QRIS, and bank transfers with automated invoicing and subscription billing so buyers complete purchases quickly.
             </p>
           </div>
 
           <div class="metric-box">
             <div class="metric-box__header">
-              <div class="metric-box__stat metric-box__stat--indigo" data-i18n="metric3_stat">AI &amp; Cloud</div>
-              <span class="metric-box__tag" data-i18n="metric3_tag">Automation &amp; Infrastructure</span>
+              <div class="metric-box__stat metric-box__stat--indigo">AI &amp; Cloud</div>
+              <span class="metric-box__tag">Automation &amp; Cost Control</span>
             </div>
-            <h3 class="metric-box__title" data-i18n="metric3_title">AI Automations &amp; Server Optimization</h3>
-            <p class="metric-box__desc" data-i18n="metric3_desc">
-              Deploy 24/7 AI assistants to handle customer inquiries automatically and optimize cloud server setups to reduce monthly running costs while ensuring high uptime.
+            <h3 class="metric-box__title">AI Assistants &amp; Server Cost Reduction</h3>
+            <p class="metric-box__desc">
+              I deploy 24/7 AI assistants that answer and qualify customer leads automatically, and I restructure cloud servers to cut wasted monthly hosting bills.
             </p>
           </div>
-
         </div>
-
       </div>
     </section>
 
-    <!-- Section 01: Why Founders & Companies Partner With Me -->
     <section class="section section--light" id="results">
       <div class="container">
-        
         <div class="section-header">
-          <span class="section-eyebrow" data-i18n="s1_eyebrow">Business Advantage</span>
-          <h2 class="section-heading" data-i18n="s1_heading">Practical engineering focused on speed, cost efficiency, and uptime.</h2>
-          <p class="section-subtext" data-i18n="s1_subtext">
-            Clear technical execution without unnecessary complexity. I manage the architecture, development, and cloud infrastructure so your platform runs efficiently.
+          <span class="section-eyebrow">Why Founders Work With Me</span>
+          <h2 class="section-heading">Direct senior engineering focused on checkout speed, server efficiency, and uptime.</h2>
+          <p class="section-subtext">
+            I handle system architecture, full-stack coding, payment integration, and production deployment directly so your product launches on schedule.
           </p>
         </div>
 
         <div class="value-grid">
-          
           <div class="value-card">
             <div class="value-card__icon value-card__icon--green">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <line x1="12" y1="1" x2="12" y2="23"></line>
                 <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
               </svg>
             </div>
-            <h3 class="value-card__title" data-i18n="val1_title">Fast Loading &amp; Smooth Payments</h3>
-            <p class="value-card__text" data-i18n="val1_text">
-              Slow websites lose sales. I ensure your pages load quickly and checkouts (credit cards, Apple Pay, local bank transfers) work effortlessly so customers finish their purchases without friction.
+            <h3 class="value-card__title">Fast Pages &amp; Reliable Checkouts</h3>
+            <p class="value-card__text">
+              Slow pages cost you orders. I build fast-loading web pages and reliable checkouts across credit cards, Apple Pay, QRIS, and bank transfers so buyers finish paying without drop-offs.
             </p>
           </div>
 
           <div class="value-card">
             <div class="value-card__icon value-card__icon--blue">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
                 <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
                 <line x1="12" y1="22.08" x2="12" y2="12"></line>
               </svg>
             </div>
-            <h3 class="value-card__title" data-i18n="val2_title">Lean &amp; Cost-Efficient Setup</h3>
-            <p class="value-card__text" data-i18n="val2_text">
-              You shouldn't overpay for servers or expensive subscriptions you don't need. I build efficient systems that handle high customer traffic while keeping monthly running costs low.
+            <h3 class="value-card__title">Lean Cloud &amp; Hosting Costs</h3>
+            <p class="value-card__text">
+              You should not overpay for oversized servers or unused third-party tools. I right-size databases, caching, and cloud infrastructure so your system handles traffic spikes on a lean monthly budget.
             </p>
           </div>
 
           <div class="value-card">
             <div class="value-card__icon value-card__icon--indigo">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
               </svg>
             </div>
-            <h3 class="value-card__title" data-i18n="val3_title">Reliable &amp; Worry-Free Operations</h3>
-            <p class="value-card__text" data-i18n="val3_text">
-              Your platform shouldn't crash during a marketing campaign or busy weekend. I build stable systems with automated backups and security so your business runs smoothly 24/7.
+            <h3 class="value-card__title">Production Stability &amp; Automated Backups</h3>
+            <p class="value-card__text">
+              Your application must stay online during campaigns and peak hours. I configure automated database backups, error alerts, and payment safeguards to keep daily operations stable.
             </p>
           </div>
 
           <div class="value-card">
             <div class="value-card__icon value-card__icon--amber">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <circle cx="12" cy="12" r="10"></circle>
                 <polyline points="12 6 12 12 16 14"></polyline>
               </svg>
             </div>
-            <h3 class="value-card__title" data-i18n="val4_title">Direct &amp; Fast Execution</h3>
-            <p class="value-card__text" data-i18n="val4_text">
-              No middle managers, agency markups, or endless meetings. You work directly with a senior builder who turns your requirements into a working product on a clear schedule.
+            <h3 class="value-card__title">Direct Senior Execution, Zero Agency Layers</h3>
+            <p class="value-card__text">
+              You do not pay agency markups or repeat requirements through account managers. You work directly with me from architecture through launch on a clear milestone schedule.
             </p>
           </div>
-
         </div>
-
       </div>
     </section>
 
-    <!-- Section 02: Selected Work & Case Studies -->
     <section class="section" id="case-studies">
       <div class="container">
-        
         <div class="section-header">
-          <span class="section-eyebrow" data-i18n="s2_eyebrow">Client Case Studies</span>
-          <h2 class="section-heading" data-i18n="s2_heading">Real Client Projects. Real Business Results.</h2>
-          <p class="section-subtext" data-i18n="s2_subtext">
-            See how businesses improved customer experience, automated sales inquiries, and modernized their systems.
+          <span class="section-eyebrow">Client Case Studies</span>
+          <h2 class="section-heading">Web Platform, WhatsApp SaaS, and System Rescue Case Studies</h2>
+          <p class="section-subtext">
+            Direct product builds and codebase turnarounds delivered for commercial clients.
           </p>
         </div>
 
         <div class="case-studies-list">
-          
-          <!-- Case Study 1: The Luxe Week -->
           <article class="case-card spotlight-card">
             <div class="case-card__body">
               <div class="case-meta-row">
-                <span class="badge-client" data-i18n="c1_client">GLOBAL LUXURY TRAVEL &amp; E-COMMERCE</span>
+                <span class="badge-client">Global Luxury Travel &amp; E-Commerce</span>
                 <div class="case-meta-pills">
                   <span class="meta-pill">2023-2024</span>
-                  <span class="meta-pill" data-i18n="c1_role">Lead Technical Partner</span>
-                  <span class="meta-pill" data-i18n="c1_scope">6-Week Sprint</span>
+                  <span class="meta-pill">Lead Technical Partner</span>
+                  <span class="meta-pill">6-Week Sprint</span>
                 </div>
               </div>
 
-              <h3 class="case-card__title" data-i18n="c1_title">The Luxe Week: Modern Booking Platform &amp; 24/7 AI Customer Assistant</h3>
+              <h3 class="case-card__title">The Luxe Week: Multi-Currency Booking Platform &amp; 24/7 AI Lead Assistant</h3>
 
               <div class="case-card__story">
                 <div class="story-block">
-                  <span class="story-label" data-i18n="story_challenge">THE BUSINESS PROBLEM</span>
-                  <p data-i18n="c1_challenge">The luxury travel company struggled with a slow website that couldn't handle global currencies, easy mobile payments, or high volumes of late-night customer inquiries.</p>
+                  <span class="story-label">Business Problem</span>
+                  <p>The travel company operated on a slow booking website that could not process multi-currency payments, Apple Pay on mobile, or late-night buyer inquiries across timezones.</p>
                 </div>
                 <div class="story-block">
-                  <span class="story-label" data-i18n="story_solution">THE SOLUTION</span>
-                  <p data-i18n="c1_solution">Built a fast, modern website from the ground up, added multi-currency checkouts (USD, EUR, GBP) with Apple Pay, and set up an automated AI assistant to answer and qualify customer leads 24/7.</p>
+                  <span class="story-label">Solution Delivered</span>
+                  <p>I rebuilt the web platform from scratch, integrated Stripe checkouts in USD, EUR, and GBP with Apple Pay, and deployed a 24/7 AI assistant to answer questions and qualify leads.</p>
                 </div>
                 <div class="story-block">
-                  <span class="story-label" data-i18n="story_outcome">BUSINESS RESULT</span>
-                  <p data-i18n="c1_outcome">Customers worldwide can now book trips easily in their local currency, while the sales team receives pre-qualified customer leads automatically.</p>
+                  <span class="story-label">Business Result</span>
+                  <p>International guests now pay directly in USD, EUR, or GBP on mobile and desktop, while overnight buyer questions are answered, qualified, and synced to the sales team automatically.</p>
                 </div>
               </div>
 
               <div class="case-card__footer">
                 <div class="case-tags">
-                  <span data-i18n="c1_tag1">Custom Web Platform</span><span data-i18n="c1_tag2">Global Multi-Currency</span><span data-i18n="c1_tag3">24/7 AI Assistant</span><span data-i18n="c1_tag4">Automated Lead Sync</span>
+                  <span>Custom Booking Platform</span>
+                  <span>Stripe Multi-Currency &amp; Apple Pay</span>
+                  <span>24/7 AI Lead Qualification</span>
+                  <span>Automated CRM Sync</span>
                 </div>
                 <a href="https://www.theluxeweek.com" target="_blank" rel="noopener noreferrer" class="btn-link">
-                  <span data-i18n="visit_platform">Visit Live Platform</span>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                  <span>Visit Live Platform</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
                 </a>
               </div>
             </div>
           </article>
 
-          <!-- Case Study 2: 1Engage Enterprise Omnichannel -->
           <article class="case-card spotlight-card">
             <div class="case-card__body">
               <div class="case-meta-row">
-                <span class="badge-client" data-i18n="c3_client">SINARMAS GROUP / 1ENGAGE</span>
+                <span class="badge-client">Sinarmas Group / 1Engage</span>
                 <div class="case-meta-pills">
                   <span class="meta-pill">2022-2023</span>
-                  <span class="meta-pill" data-i18n="c3_role">Core Architect</span>
-                  <span class="meta-pill" data-i18n="c3_scope">SaaS Platform</span>
+                  <span class="meta-pill">Core Architect</span>
+                  <span class="meta-pill">SaaS Platform</span>
                 </div>
               </div>
-              <h3 class="case-card__title" data-i18n="c3_title">1Engage: Automated WhatsApp Messaging &amp; Cloud Call Center</h3>
+
+              <h3 class="case-card__title">1Engage: High-Volume WhatsApp Broadcasts &amp; Browser Cloud Contact Center</h3>
 
               <div class="case-card__story">
                 <div class="story-block">
-                  <span class="story-label" data-i18n="story_challenge">THE BUSINESS PROBLEM</span>
-                  <p data-i18n="c3_challenge">Businesses needed an affordable way to send large-scale broadcast updates over WhatsApp and manage incoming customer phone calls without buying expensive call-center equipment.</p>
+                  <span class="story-label">Business Problem</span>
+                  <p>Enterprise teams needed an affordable way to send verified WhatsApp broadcasts and answer inbound customer support calls without buying on-premise PBX phone hardware.</p>
                 </div>
                 <div class="story-block">
-                  <span class="story-label" data-i18n="story_solution">THE SOLUTION</span>
-                  <p data-i18n="c3_solution">Built a web-based platform that sends high-volume WhatsApp messages reliably and lets support agents answer phone calls directly through their web browser.</p>
+                  <span class="story-label">Solution Delivered</span>
+                  <p>I architected a multi-tenant web SaaS platform combining queued WhatsApp campaign delivery with browser-based voice calling and live support queue routing.</p>
                 </div>
                 <div class="story-block">
-                  <span class="story-label" data-i18n="story_outcome">BUSINESS RESULT</span>
-                  <p data-i18n="c3_outcome">Enabled companies to reach thousands of customers instantly and handle support calls from anywhere with zero physical hardware costs.</p>
+                  <span class="story-label">Business Result</span>
+                  <p>Marketing and support teams run verified WhatsApp campaigns and answer inbound customer voice calls directly in their browser, removing physical desk-phone hardware costs.</p>
                 </div>
               </div>
 
               <div class="case-card__footer">
                 <div class="case-tags">
-                  <span data-i18n="c3_tag1">WhatsApp Messaging</span><span data-i18n="c3_tag2">Browser Call Center</span><span data-i18n="c3_tag3">High-Volume Delivery</span><span data-i18n="c3_tag4">Custom Business SaaS</span>
+                  <span>WhatsApp Business API</span>
+                  <span>Browser Voice Contact Center</span>
+                  <span>Queued Broadcast Engine</span>
+                  <span>Multi-Tenant B2B SaaS</span>
                 </div>
                 <a href="https://1engage.ai" target="_blank" rel="noopener noreferrer" class="btn-link">
-                  <span data-i18n="visit_platform">Visit Live Platform</span>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                  <span>Visit Live Platform</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
                 </a>
               </div>
             </div>
           </article>
 
-          <!-- Case Study 3: Optics POS + AI Intelligence -->
           <article class="case-card spotlight-card">
             <div class="case-card__body">
               <div class="case-meta-row">
-                <span class="badge-client" data-i18n="c4_client">RETAIL &amp; CLINICAL ERP</span>
+                <span class="badge-client">Retail &amp; Optical Clinic POS</span>
                 <div class="case-meta-pills">
                   <span class="meta-pill">2024</span>
-                  <span class="meta-pill" data-i18n="c4_role">System Rescue &amp; Build</span>
-                  <span class="meta-pill" data-i18n="c4_scope">POS + AI</span>
+                  <span class="meta-pill">System Rescue &amp; Build</span>
+                  <span class="meta-pill">POS &amp; Patient Lookup</span>
                 </div>
               </div>
-              <h3 class="case-card__title" data-i18n="c4_title">Optics POS: Rescuing an Abandoned Retail System &amp; Training Store Staff</h3>
+
+              <h3 class="case-card__title">Optics POS: Rescuing an Abandoned Retail System &amp; Digitizing Lens Records</h3>
 
               <div class="case-card__story">
                 <div class="story-block">
-                  <span class="story-label" data-i18n="story_challenge">THE BUSINESS PROBLEM</span>
-                  <p data-i18n="c4_challenge">The optical store was left with a broken, unfinished checkout system after their previous developer disappeared, forcing store staff back to handwriting lens prescriptions on paper.</p>
+                  <span class="story-label">Business Problem</span>
+                  <p>After a previous contractor walked away from an unfinished point-of-sale build, checkout errors forced store staff back to writing customer lens prescriptions on paper cards.</p>
                 </div>
                 <div class="story-block">
-                  <span class="story-label" data-i18n="story_solution">THE SOLUTION</span>
-                  <p data-i18n="c4_solution">Took full ownership to fix all checkout errors, added a smart search tool so staff can find patient prescription histories instantly, and provided hands-on staff training with reliable support.</p>
+                  <span class="story-label">Solution Delivered</span>
+                  <p>I took over the codebase, fixed all checkout and receipt bugs, built an instant patient prescription search tool, and trained store staff on daily counter operations.</p>
                 </div>
                 <div class="story-block">
-                  <span class="story-label" data-i18n="story_outcome">BUSINESS RESULT</span>
-                  <p data-i18n="c4_outcome">Sped up checkout and prescription lookup, eliminated manual paper filing, and gave the store team responsive technical support.</p>
+                  <span class="story-label">Business Result</span>
+                  <p>Cashiers retrieve repeat customer lens histories in seconds at the counter instead of digging through paper binders, process daily sales reliably, and have direct ongoing support.</p>
                 </div>
               </div>
 
               <div class="case-card__footer">
                 <div class="case-tags">
-                  <span data-i18n="c4_tag1">System Rescue &amp; Fixes</span><span data-i18n="c4_tag2">Hands-On Staff Training</span><span data-i18n="c4_tag3">Smart Prescription Search</span><span data-i18n="c4_tag4">Dedicated Support</span>
+                  <span>Codebase Rescue</span>
+                  <span>Instant Prescription Search</span>
+                  <span>On-Site Staff Training</span>
+                  <span>Post-Launch Support</span>
                 </div>
               </div>
             </div>
           </article>
-
         </div>
 
-        <!-- Enterprise Track Record Section -->
         <div class="enterprise-track-block">
-          <div class="section-header" style="margin-top: 50px; margin-bottom: 24px; text-align: left;">
-            <span class="section-eyebrow" data-i18n="ent_eyebrow">Enterprise Experience</span>
-            <h3 class="section-heading" style="font-size: 26px;" data-i18n="ent_heading">Proven Experience with High-Traffic Platforms</h3>
+          <div class="enterprise-track-header">
+            <span class="section-eyebrow">In-House Senior Engineering</span>
+            <h3 class="section-heading enterprise-track-heading">Production Engineering at Southeast Asia High-Traffic Platforms</h3>
+            <p class="section-subtext">
+              Alongside direct client consulting, I built and optimized production systems serving millions of users at major technology companies.
+            </p>
           </div>
 
           <div class="mini-cases-grid">
             <div class="mini-case-card spotlight-card">
-              <div class="mini-case-tag">GOPAY / GOTO FINANCIAL</div>
-              <h4 data-i18n="ent_c1_title">Digital Insurance &amp; Fast Checkouts</h4>
-              <p data-i18n="ent_c1_desc">Improved checkout response times and streamlined the digital insurance purchase flow for GoPay users.</p>
+              <div class="mini-case-tag">GoPay / GoTo Financial</div>
+              <h4>Digital Insurance Issuance &amp; Auto-Debit Billing</h4>
+              <p>Engineered backend underwriting APIs, product recommendation logic, and recurring monthly auto-debit checkouts for digital insurance inside the GoPay app ecosystem.</p>
             </div>
 
             <div class="mini-case-card spotlight-card">
-              <div class="mini-case-tag">NOICE AUDIO PLATFORM</div>
-              <h4 data-i18n="ent_c2_title">Hosting &amp; Server Cost Savings</h4>
-              <p data-i18n="ent_c2_desc">Restructured data workflows for audio streaming platform Noice to lower monthly server hosting costs.</p>
+              <div class="mini-case-tag">Noice Audio Platform</div>
+              <h4>Data Pipeline &amp; Cloud Hosting Cost Reduction</h4>
+              <p>Restructured backend caching and data delivery workflows for Indonesia's audio streaming platform to eliminate redundant queries and lower monthly cloud server bills.</p>
             </div>
 
             <div class="mini-case-card spotlight-card">
-              <div class="mini-case-tag">HALODOC HEALTH-TECH</div>
-              <h4 data-i18n="ent_c3_title">Corporate Healthcare Portals</h4>
-              <p data-i18n="ent_c3_desc">Built fast, reliable administrative portals for Halodoc B2B corporate healthcare clients.</p>
+              <div class="mini-case-tag">Halodoc Health-Tech</div>
+              <h4>Corporate B2B Healthcare Portals</h4>
+              <p>Rebuilt enterprise administration portals used by corporate HR and healthcare teams to manage employee medical coverage and benefit claims.</p>
             </div>
 
             <div class="mini-case-card spotlight-card">
-              <div class="mini-case-tag">SOCIALBREAD &amp; SPLITOFF</div>
-              <h4 data-i18n="ent_c4_title">Creator Marketplaces &amp; Mobile Shopping</h4>
-              <p data-i18n="ent_c4_desc">Built marketplace systems for Socialbread and retail backend APIs for Splitoff mobile shopping apps.</p>
+              <div class="mini-case-tag">Socialbread &amp; Splitoff</div>
+              <h4>Creator Marketplace &amp; Mobile Retail APIs</h4>
+              <p>Built campaign management and automated payout flows for Socialbread, plus checkout backend APIs powering Splitoff's iOS and Android shopping apps.</p>
             </div>
           </div>
         </div>
-
       </div>
     </section>
 
-    <!-- Section 03: Deliverables & Services -->
     <section class="section section--light" id="capabilities">
       <div class="container">
-        
         <div class="section-header">
-          <span class="section-eyebrow" data-i18n="s3_eyebrow">Services</span>
-          <h2 class="section-heading" data-i18n="s3_heading">Complete Technology Solutions for Your Business</h2>
-          <p class="section-subtext" data-i18n="s3_subtext">
-            I build new web products, add workflow automation, and optimize existing systems.
+          <span class="section-eyebrow">Services</span>
+          <h2 class="section-heading">Custom Web Development, Payment Integration &amp; AI Automation Services</h2>
+          <p class="section-subtext">
+            I build new digital products from scratch, integrate automated payments and AI workflows, and rescue or speed up existing systems.
           </p>
         </div>
 
         <div class="services-grid">
-          
           <div class="service-box spotlight-card">
             <div class="service-box__num">01</div>
-            <h3 class="service-box__title" data-i18n="srv1_title">Custom Web Apps &amp; SaaS Platforms</h3>
-            <p class="service-box__text" data-i18n="srv1_text">
-              Launch your custom web application, customer portal, or subscription platform. Includes modern design, secure customer logins, automated billing, and an easy management dashboard for your team.
+            <h3 class="service-box__title">Custom Web Apps &amp; SaaS Platforms</h3>
+            <p class="service-box__text">
+              I build custom web applications, B2B client portals, and subscription SaaS products complete with role-based logins, automated billing, and clear admin dashboards.
             </p>
             <ul class="service-box__list">
-              <li data-i18n="srv1_i1">Customer Portals &amp; Subscription Memberships</li>
-              <li data-i18n="srv1_i2">Global &amp; Local Payments (Credit Cards, QRIS, Bank Transfers)</li>
-              <li data-i18n="srv1_i3">Easy-to-Use Admin &amp; Management Dashboards</li>
+              <li>Customer Portals, Booking Systems &amp; Subscription SaaS</li>
+              <li>Global &amp; Local Checkouts (Stripe, Apple Pay, QRIS, Bank Transfer)</li>
+              <li>Admin, Inventory &amp; Reporting Dashboards for Your Team</li>
             </ul>
           </div>
 
           <div class="service-box spotlight-card">
             <div class="service-box__num">02</div>
-            <h3 class="service-box__title" data-i18n="srv2_title">AI Assistants &amp; Workflow Automation</h3>
-            <p class="service-box__text" data-i18n="srv2_text">
-              Save hours of manual work every week. We integrate smart AI assistants into your business to answer customer questions 24/7, search product catalogs instantly, and update your sales CRM automatically.
+            <h3 class="service-box__title">24/7 AI Assistants &amp; Workflow Automation</h3>
+            <p class="service-box__text">
+              I integrate custom AI assistants and automated workflows into your website, WhatsApp, or internal tools to answer buyer questions 24/7, search catalogs, and sync leads to your CRM.
             </p>
             <ul class="service-box__list">
-              <li data-i18n="srv2_i1">24/7 Customer Inquiry AI Assistants</li>
-              <li data-i18n="srv2_i2">Instant Product Catalog &amp; Document Search</li>
-              <li data-i18n="srv2_i3">Automated Lead Capture &amp; CRM Syncing</li>
+              <li>24/7 Customer Support &amp; Lead Qualification Assistants</li>
+              <li>Product Catalog, Policy &amp; Internal Document Search</li>
+              <li>Automated Lead Routing, Invoicing &amp; CRM Updates</li>
             </ul>
           </div>
 
           <div class="service-box spotlight-card">
             <div class="service-box__num">03</div>
-            <h3 class="service-box__title" data-i18n="srv3_title">Mobile App Backends &amp; Connected Systems</h3>
-            <p class="service-box__text" data-i18n="srv3_text">
-              The reliable engine behind your iOS and Android mobile apps. Handles real-time messaging, live GPS tracking, push notifications, and fast data synchronization for your users.
+            <h3 class="service-box__title">Mobile App Backends &amp; Real-Time APIs</h3>
+            <p class="service-box__text">
+              I engineer the backend APIs and database architecture powering iOS and Android apps, including real-time chat, live GPS dispatch tracking, push notifications, and secure auth.
             </p>
             <ul class="service-box__list">
-              <li data-i18n="srv3_i1">Fast &amp; Reliable Mobile App Backends</li>
-              <li data-i18n="srv3_i2">Live GPS Tracking &amp; Instant In-App Messaging</li>
-              <li data-i18n="srv3_i3">App Store &amp; Play Store Launch Ready</li>
+              <li>REST &amp; Real-Time WebSocket Backends for iOS and Android</li>
+              <li>Live GPS Fleet Tracking, Push Alerts &amp; In-App Messaging</li>
+              <li>Production Infrastructure Ready for App Store &amp; Play Store Release</li>
             </ul>
           </div>
 
           <div class="service-box spotlight-card">
             <div class="service-box__num">04</div>
-            <h3 class="service-box__title" data-i18n="srv4_title">Speed Optimization &amp; Server Cost Savings</h3>
-            <p class="service-box__text" data-i18n="srv4_text">
-              If your app is loading slowly or your monthly cloud hosting bills keep climbing, I diagnose the root causes, speed up your screens, and eliminate wasted hosting expenses.
+            <h3 class="service-box__title">System Rescue, Speed &amp; Cloud Cost Optimization</h3>
+            <p class="service-box__text">
+              If an existing codebase was left unfinished, pages load slowly, or cloud server bills keep rising, I audit the bottleneck, fix broken workflows, and cut wasted hosting spend.
             </p>
             <ul class="service-box__list">
-              <li data-i18n="srv4_i1">Significant Monthly Server &amp; Cloud Savings</li>
-              <li data-i18n="srv4_i2">Faster Screen Loading &amp; Smoother User Experience</li>
-              <li data-i18n="srv4_i3">Zero-Downtime Improvements without Disrupting Users</li>
+              <li>Takeover &amp; Stabilization of Unfinished or Buggy Codebases</li>
+              <li>Database Query Tuning, Caching &amp; Faster Page Responses</li>
+              <li>Lower Monthly Cloud Hosting Bills Without Service Downtime</li>
             </ul>
           </div>
-
         </div>
 
-        <!-- Engagement Tiers & Investment Floor -->
-        <div class="pricing-tiers-block">
+        <div class="pricing-tiers-block" id="engagement-models">
           <div class="section-header">
-            <span class="section-eyebrow" data-i18n="price_eyebrow">Engagement Models</span>
-            <h3 class="section-heading" data-i18n="price_heading">Simple, Transparent Engagement Models</h3>
-            <p class="section-subtext" data-i18n="price_subtext">Clear milestone deliverables, direct communication, and you own 100% of your code and assets.</p>
+            <span class="section-eyebrow">Engagement Models</span>
+            <h3 class="section-heading">Transparent Milestone &amp; Retainer Engagement Models</h3>
+            <p class="section-subtext">
+              Fixed milestone deliverables, direct communication with me, and 100% ownership of your source code and cloud accounts.
+            </p>
           </div>
 
           <div class="pricing-grid">
             <div class="pricing-card spotlight-card">
-              <span class="pricing-badge" data-i18n="price1_badge">FOCUSED SPRINT</span>
-              <h4 class="pricing-title" data-i18n="price1_title">Specific Feature or Fix</h4>
-              <div class="pricing-floor" data-i18n="price1_floor">Milestone-Based</div>
-              <p class="pricing-desc" data-i18n="price1_desc">Ideal for building a specific feature, adding payment checkouts, setting up an AI assistant, or fixing performance bottlenecks with a defined timeline and scope.</p>
+              <span class="pricing-badge">Focused Sprint</span>
+              <h4 class="pricing-title">Feature, Integration, or Rescue</h4>
+              <div class="pricing-floor">Milestone-Based</div>
+              <p class="pricing-desc">Best for shipping a specific module, adding Stripe or QRIS payments, deploying an AI assistant, or fixing performance and checkout bugs on a clear 1 to 3 week schedule.</p>
               <ul class="pricing-features">
-                <li data-i18n="price1_f1">✓ Clearly defined milestone &amp; timeline</li>
-                <li data-i18n="price1_f2">✓ Regular progress demos you can test</li>
-                <li data-i18n="price1_f3">✓ Complete handover &amp; walkthrough</li>
+                <li>Written scope, deliverables &amp; target dates</li>
+                <li>Live staging preview link to test before release</li>
+                <li>Clean handover documentation &amp; walkthrough</li>
               </ul>
-            </div>
-
-            <div class="pricing-card pricing-card--featured spotlight-card">
-              <span class="pricing-badge pricing-badge--featured" data-i18n="price2_badge">FULL BUILD</span>
-              <h4 class="pricing-title" data-i18n="price2_title">End-to-End Product Build</h4>
-              <div class="pricing-floor" data-i18n="price2_floor">Custom Project Scope</div>
-              <p class="pricing-desc" data-i18n="price2_desc">We take your product from idea to a live, working platform. Covers design, development, payments, and release in clear, manageable stages.</p>
-              <ul class="pricing-features">
-                <li data-i18n="price2_f1">✓ Complete web or mobile platform</li>
-                <li data-i18n="price2_f2">✓ Secure payment &amp; checkout setup</li>
-                <li data-i18n="price2_f3">✓ Smart automation &amp; customer workflows</li>
-                <li data-i18n="price2_f4">✓ Team onboarding &amp; operational training</li>
-              </ul>
+              <a href="#contact" class="btn btn--outline btn--full pricing-card__cta" data-select-scope="sprint">Request Focused Sprint</a>
             </div>
 
             <div class="pricing-card spotlight-card">
-              <span class="pricing-badge" data-i18n="price3_badge">LONG-TERM PARTNER</span>
-              <h4 class="pricing-title" data-i18n="price3_title">Dedicated Tech Advisor &amp; Lead</h4>
-              <div class="pricing-floor" data-i18n="price3_floor">Monthly Retainer</div>
-              <p class="pricing-desc" data-i18n="price3_desc">Have an experienced senior engineer on your team without the cost of a full-time executive. Continuous feature improvements, system maintenance, and priority support.</p>
+              <span class="pricing-badge">Full Product Build</span>
+              <h4 class="pricing-title">End-to-End MVP or Platform (0-to-1)</h4>
+              <div class="pricing-floor">Scoped by Milestone</div>
+              <p class="pricing-desc">I take your product from requirements to a live production platform, covering architecture, web interface, backend APIs, payment checkouts, and team onboarding.</p>
               <ul class="pricing-features">
-                <li data-i18n="price3_f1">✓ Dedicated weekly engineering hours</li>
-                <li data-i18n="price3_f2">✓ Ongoing system health &amp; security checks</li>
-                <li data-i18n="price3_f3">✓ Priority on-call support for launches</li>
+                <li>Complete web application or mobile backend</li>
+                <li>Payment gateway, auth &amp; admin dashboard</li>
+                <li>Automated customer notifications &amp; AI flows</li>
+                <li>Staff training &amp; post-launch stabilization</li>
               </ul>
+              <a href="#contact" class="btn btn--primary btn--full pricing-card__cta" data-select-scope="full_build">Plan Full Product Build</a>
+            </div>
+
+            <div class="pricing-card spotlight-card">
+              <span class="pricing-badge">Ongoing Partner</span>
+              <h4 class="pricing-title">Dedicated Technical Advisor &amp; Lead</h4>
+              <div class="pricing-floor">Monthly Retainer</div>
+              <p class="pricing-desc">Keep a senior product engineer on your team without a full-time executive salary. Ideal for continuous feature shipping, architecture reviews, and priority production support.</p>
+              <ul class="pricing-features">
+                <li>Reserved weekly senior engineering capacity</li>
+                <li>Architecture oversight, code review &amp; security</li>
+                <li>Priority support for launches &amp; critical fixes</li>
+              </ul>
+              <a href="#contact" class="btn btn--outline btn--full pricing-card__cta" data-select-scope="retainer">Discuss Monthly Retainer</a>
             </div>
           </div>
         </div>
-
       </div>
     </section>
 
-    <!-- Section: 4-Step Collaboration Process -->
     <section class="section" id="process">
       <div class="container">
-        
         <div class="section-header">
-          <span class="section-eyebrow" data-i18n="proc_eyebrow">Process</span>
-          <h2 class="section-heading" data-i18n="proc_heading">A Simple 4-Step Process from Idea to Launch</h2>
-          <p class="section-subtext" data-i18n="proc_subtext">
-            Clear communication, regular progress demos, and full handover documentation.
+          <span class="section-eyebrow">Delivery Process</span>
+          <h2 class="section-heading">A Clear 4-Step Delivery Process from Scope to Launch</h2>
+          <p class="section-subtext">
+            Plain-language communication, testable staging previews at every milestone, and complete documentation at handover.
           </p>
         </div>
 
         <div class="process-grid">
-          
           <div class="process-card spotlight-card">
-            <div class="process-card__step" data-i18n="proc1_step">STEP 01</div>
-            <h3 class="process-card__title" data-i18n="proc1_title">Goal &amp; Scope Alignment</h3>
-            <p class="process-card__text" data-i18n="proc1_text">
-              We discuss what you want to achieve, who your customers are, and define the essential features to launch without wasted time or budget.
+            <div class="process-card__step">Step 01</div>
+            <h3 class="process-card__title">Goal &amp; Scope Alignment</h3>
+            <p class="process-card__text">
+              I review your business goal, user workflow, and target timeline, then lock in the core features and milestone breakdown before coding begins.
             </p>
           </div>
 
           <div class="process-card spotlight-card">
-            <div class="process-card__step" data-i18n="proc2_step">STEP 02</div>
-            <h3 class="process-card__title" data-i18n="proc2_title">Milestone Building &amp; Previews</h3>
-            <p class="process-card__text" data-i18n="proc2_text">
-              Work is built in focused stages. You get live preview links to test features as they are built, plus regular plain-language progress updates.
+            <div class="process-card__step">Step 02</div>
+            <h3 class="process-card__title">Milestone Build &amp; Live Previews</h3>
+            <p class="process-card__text">
+              I build your product in focused milestones and share a live staging URL so you can click through real features and give feedback early.
             </p>
           </div>
 
           <div class="process-card spotlight-card">
-            <div class="process-card__step" data-i18n="proc3_step">STEP 03</div>
-            <h3 class="process-card__title" data-i18n="proc3_title">Real-World Testing &amp; Training</h3>
-            <p class="process-card__text" data-i18n="proc3_text">
-              We test payment flows and edge cases thoroughly, and I walk your team through how to use and manage everything easily.
+            <div class="process-card__step">Step 03</div>
+            <h3 class="process-card__title">Payment Testing &amp; Team Walkthrough</h3>
+            <p class="process-card__text">
+              I test payment checkouts, edge cases, and mobile responsiveness with you, then guide your staff through daily admin operations.
             </p>
           </div>
 
           <div class="process-card spotlight-card">
-            <div class="process-card__step" data-i18n="proc4_step">STEP 04</div>
-            <h3 class="process-card__title" data-i18n="proc4_title">Smooth Launch &amp; Support</h3>
-            <p class="process-card__text" data-i18n="proc4_text">
-              We launch your product live, hand over all accounts and credentials, and I provide post-launch support.
+            <div class="process-card__step">Step 04</div>
+            <h3 class="process-card__title">Production Launch &amp; Handover</h3>
+            <p class="process-card__text">
+              I deploy your system to production, transfer 100% of repositories and server credentials to your accounts, and support you post-launch.
             </p>
           </div>
-
         </div>
-
       </div>
     </section>
 
-    <!-- Section 04: Track Record & Trusted Experience -->
     <section class="section section--light" id="track-record">
       <div class="container">
-        
         <div class="section-header">
-          <span class="section-eyebrow" data-i18n="s4_eyebrow">Track Record</span>
-          <h2 class="section-heading" data-i18n="s4_heading">Companies &amp; Teams I Have Worked With</h2>
-          <p class="section-subtext" data-i18n="s4_subtext">
-            Over 7 years of senior engineering experience delivering business outcomes across Southeast Asia's leading unicorns, conglomerates, and global brands.
+          <span class="section-eyebrow">Track Record</span>
+          <h2 class="section-heading">Companies &amp; Product Teams I Have Worked With</h2>
+          <p class="section-subtext">
+            Over 7 years of senior engineering experience building reliable software across Southeast Asia technology companies, enterprise groups, and international brands.
           </p>
         </div>
 
         <div class="companies-strip">
           <a href="https://gopay.co.id" target="_blank" rel="noopener noreferrer" class="company-pill" title="Visit GoPay">
             <span>GoTo Financial (GoPay)</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
           </a>
           <a href="https://1engage.ai" target="_blank" rel="noopener noreferrer" class="company-pill" title="Visit 1Engage">
             <span>Sinarmas Group (1Engage)</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
           </a>
           <a href="https://www.theluxeweek.com" target="_blank" rel="noopener noreferrer" class="company-pill" title="Visit The Luxe Week">
             <span>The Luxe Week (Global)</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
           </a>
           <a href="https://noice.id" target="_blank" rel="noopener noreferrer" class="company-pill" title="Visit Noice">
             <span>Noice Audio Platform</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
           </a>
           <a href="https://www.halodoc.com" target="_blank" rel="noopener noreferrer" class="company-pill" title="Visit Halodoc">
             <span>Halodoc (Health-Tech)</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
           </a>
           <a href="https://socialbread.id" target="_blank" rel="noopener noreferrer" class="company-pill" title="Visit Socialbread">
             <span>Socialbread (Creator Platform)</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
           </a>
           <a href="https://ajaib.co.id" target="_blank" rel="noopener noreferrer" class="company-pill" title="Visit Ajaib">
-            <span>Ajaib (Fintech Unicorn)</span>
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            <span>Ajaib (Fintech)</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
           </a>
-          <div class="company-pill" title="Mobile Shopping Apps on App Store &amp; Play Store">
-            <span>Splitoff (iOS &amp; Android Apps)</span>
-            <span class="company-pill__store-badges">App Store · Play Store</span>
+          <div class="company-pill company-pill--static" title="Mobile shopping apps on App Store and Google Play">
+            <span>Splitoff (iOS &amp; Android)</span>
+            <span class="company-pill__store-badges">App Store · Google Play</span>
           </div>
         </div>
 
-        <!-- Academic Foundation (Reconciled with 7+ Years Professional Experience) -->
         <div class="academic-banner">
           <div class="academic-content">
-            <span class="academic-tag" data-i18n="acad_tag">ACADEMIC FOUNDATION &amp; CAREER TIMELINE</span>
-            <h3 data-i18n="acad_title">Bachelor of Information Systems, Universitas Tarumanagara</h3>
-            <p data-i18n="acad_desc">I completed intensive web engineering training at Purwadhika Startup &amp; Coding School. I started engineering professionally in 2018 alongside my university studies. In 2024, I graduated and published research on academic management systems in the JIKSI journal.</p>
+            <span class="academic-tag">Academic Foundation &amp; Career Timeline</span>
+            <h3>Bachelor of Information Systems, Universitas Tarumanagara</h3>
+            <p>I completed intensive web engineering training at Purwadhika Startup &amp; Coding School and began working as a software engineer in 2018 alongside my university studies. In 2024, I graduated from Universitas Tarumanagara and published peer-reviewed research on academic management systems in the JIKSI journal.</p>
           </div>
         </div>
 
-        <!-- Technical Deep-Dive & Engineer CV Callout Banner -->
-        <div class="academic-banner" style="margin-top: 16px; border-left: 4px solid var(--accent-blue);">
+        <div class="academic-banner academic-banner--callout">
           <div class="academic-content">
-            <span class="academic-tag" data-i18n="tech_cv_tag">TECHNICAL ARCHITECTURE &amp; DEEP-DIVE</span>
-            <h3 data-i18n="tech_cv_title">Looking for Technical Code Demos &amp; Full-Time Engineer CV?</h3>
-            <p data-i18n="tech_cv_desc">View my software engineering portfolio with interactive terminal interfaces, WebGL animations, and backend system architecture diagrams.</p>
-            <a href="https://ericanthonywu.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--small" style="margin-top: 14px; display: inline-flex;" data-i18n="tech_cv_btn">
-              View Developer Portfolio
-            </a>
+            <span class="academic-tag">Technical Architecture &amp; Engineer CV</span>
+            <h3>Looking for Technical Code Demos &amp; Full-Time Engineer CV?</h3>
+            <p>View my dedicated software engineering portfolio featuring interactive terminal demos, WebGL visualizations, and backend system architecture breakdowns.</p>
+            <div class="academic-cta">
+              <a href="https://ericanthonywu.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--small">
+                <span>View Developer Portfolio</span>
+              </a>
+            </div>
           </div>
         </div>
-
       </div>
     </section>
 
-    <!-- Section: Enterprise FAQs & Objection Removal -->
     <section class="section" id="faq">
       <div class="container">
-        
         <div class="section-header">
-          <span class="section-eyebrow" data-i18n="faq_eyebrow">Common Questions</span>
-          <h2 class="section-heading" data-i18n="faq_heading">Code Ownership &amp; Confidentiality</h2>
-          <p class="section-subtext" data-i18n="faq_subtext">Clear answers on code ownership, confidentiality, and project delivery.</p>
+          <span class="section-eyebrow">Frequently Asked Questions</span>
+          <h2 class="section-heading">Code Ownership, Timelines, Billing &amp; System Rescue</h2>
+          <p class="section-subtext">Direct answers on intellectual property, NDAs, project timelines, milestone billing, and existing codebase takeovers.</p>
         </div>
 
         <div class="faq-list">
-          
           <details class="faq-item">
             <summary class="faq-question">
-              <span data-i18n="faq1_q">Who owns the code and intellectual property?</span>
-              <span class="faq-icon">+</span>
+              <span>Who owns the source code and intellectual property?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </summary>
             <div class="faq-answer">
-              <p data-i18n="faq1_a">You own 100% of all intellectual property, source code, repositories, and credentials upon milestone delivery. No proprietary lock-in, no hidden licensing fees.</p>
+              <p>You own 100% of all intellectual property, source code, Git repositories, database schemas, and cloud credentials upon milestone payment. There is no vendor lock-in and no recurring license fee.</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary class="faq-question">
-              <span data-i18n="faq2_q">Do you sign a Non-Disclosure Agreement (NDA)?</span>
-              <span class="faq-icon">+</span>
+              <span>Do you sign a Non-Disclosure Agreement (NDA)?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </summary>
             <div class="faq-answer">
-              <p data-i18n="faq2_a">Yes. I routinely sign mutual NDAs before reviewing proprietary data, trade secrets, or detailed technical specifications with international founders and corporate clients.</p>
+              <p>Yes. I sign mutual NDAs before reviewing internal business workflows, proprietary data, or product specifications with founders and corporate teams.</p>
             </div>
           </details>
 
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>How long does a typical MVP or feature sprint take?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Focused feature, payment checkout, or speed optimization sprints typically take 1 to 3 weeks. A complete 0-to-1 web application or SaaS MVP typically launches within 4 to 8 weeks, with a live staging preview shared at every milestone.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>How are project payments structured?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Projects are billed per agreed milestone rather than open-ended hourly billing. Each milestone lists concrete deliverables that you verify on a live staging link before handover. For ongoing advisory and continuous development, monthly retainers reserve dedicated weekly hours.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Can you take over, fix, or speed up an existing codebase built by another team?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. I regularly audit inherited web and backend repositories, fix broken payment or checkout flows, resolve database bottlenecks, and cut wasted cloud server expenses without interrupting active customers.</p>
+            </div>
+          </details>
         </div>
-
       </div>
     </section>
 
-    <!-- Section 05: Schedule Project Consultation -->
     <section class="section section--light" id="contact">
       <div class="container">
-        
         <div class="contact-card spotlight-card">
-          
           <div class="contact-card__intro">
-            <span class="section-eyebrow" data-i18n="cform_eyebrow">Contact</span>
-            <h2 class="contact-title" data-i18n="cform_title">Ready to build or improve your digital product?</h2>
-            <p class="contact-text" data-i18n="cform_desc">
-              Tell me what you're looking to build or solve, and let's discuss the best, most cost-effective way to get it done.
+            <span class="section-eyebrow">Project Consultation</span>
+            <h2 class="contact-title">Discuss Your Web App, Automation, or System Optimization</h2>
+            <p class="contact-text">
+              Share what you are planning to build or fix, your target timeline, and any current bottlenecks. I will review your scope personally and reply with clear next steps.
             </p>
 
-            <!-- Compact Working Timezone & Global Availability Card -->
             <div class="timezone-box">
               <div class="timezone-box__header">
                 <div class="tz-base-info">
-                  <span class="tz-flag">🇮🇩</span>
+                  <span class="tz-flag" aria-hidden="true">
+                    <svg width="24" height="18" viewBox="0 0 24 18" fill="none">
+                      <rect x="0.5" y="0.5" width="23" height="17" rx="3.5" fill="#ffffff" stroke="#cbd5e1"/>
+                      <path d="M1 4C1 2.34315 2.34315 1 4 1H20C21.6569 1 23 2.34315 23 4V9H1V4Z" fill="#dc2626"/>
+                    </svg>
+                  </span>
                   <div>
-                    <span class="timezone-title" data-i18n="tz_title">BASE TIMEZONE: JAKARTA (WIB / UTC+7)</span>
+                    <span class="timezone-title">Base Timezone: Jakarta (WIB / UTC+7)</span>
                     <span class="tz-digital-clock" id="clockWIB">--:--:-- WIB</span>
                   </div>
                 </div>
                 <span class="tz-live-badge" id="tzStatusBadge">
                   <span class="tz-live-dot"></span>
-                  <span id="tzStatusText" data-i18n="tz_status_live">Working Hours Active</span>
+                  <span id="tzStatusText">Working Hours Active</span>
                 </span>
               </div>
-              <p class="tz-overlap-note" data-i18n="tz_overlap_note">
-                I am based in Jakarta (WIB / UTC+7) and can schedule meetings across US, European, and APAC timezones.
+              <p class="tz-overlap-note">
+                Based in Jakarta (UTC+7) with flexible call windows overlapping APAC, European, and US working hours.
               </p>
             </div>
 
             <div class="contact-direct-items">
-              <div class="direct-row" style="cursor: pointer;" id="copyEmailBlock" title="Click to copy email address">
-                <div class="direct-icon">
+              <button type="button" class="direct-row" id="copyEmailBtn" aria-label="Copy direct email address ericanthonywu89@gmail.com">
+                <span class="direct-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                     <polyline points="22,6 12,13 2,6"></polyline>
                   </svg>
-                </div>
-                <div style="flex: 1;">
-                  <span class="direct-label" data-i18n="direct_email_label">DIRECT EMAIL (CLICK TO COPY)</span>
+                </span>
+                <span class="direct-body">
+                  <span class="direct-label">Direct Email (Click to Copy)</span>
                   <span class="direct-value" id="emailVal">ericanthonywu89@gmail.com</span>
-                </div>
-                <button type="button" class="btn btn--tiny" id="copyEmailBtn" data-i18n="copy_btn">Copy</button>
-              </div>
+                </span>
+                <span class="copy-pill" id="copyEmailPill">Copy</span>
+              </button>
 
-              <a href="https://www.linkedin.com/in/ericanthonywu/" target="_blank" rel="noopener noreferrer" class="direct-row">
-                <div class="direct-icon">
+              <a href="https://www.linkedin.com/in/ericanthonywu/" target="_blank" rel="noopener noreferrer" class="direct-row" aria-label="Open Eric Anthony LinkedIn profile">
+                <span class="direct-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
                     <rect x="2" y="9" width="4" height="12"></rect>
                     <circle cx="4" cy="4" r="2"></circle>
                   </svg>
-                </div>
-                <div>
-                  <span class="direct-label" data-i18n="direct_li_label">LINKEDIN PROFILE</span>
+                </span>
+                <span class="direct-body">
+                  <span class="direct-label">LinkedIn Profile</span>
                   <span class="direct-value">linkedin.com/in/ericanthonywu</span>
-                </div>
+                </span>
               </a>
             </div>
           </div>
 
-          <!-- Interactive Client Inquiry Form -->
           <div class="contact-card__form">
             <form id="contactForm" class="client-form">
-              <!-- Web3Forms Integration -->
               <input type="hidden" name="access_key" value="e24711e5-ecf8-4265-a880-68e184e1c72e">
               <input type="hidden" name="subject" value="New Client Inquiry from ericanthonywu.github.io">
-              <input type="hidden" name="from_name" value="Eric Anthony Client Website">
-              <input type="checkbox" name="botcheck" style="display: none;">
-              
+              <input type="hidden" name="from_name" value="Eric Anthony Client Website (EN)">
+              <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
+
               <div class="form-row">
                 <div class="form-group">
-                  <label for="clientName" class="form-label" data-i18n="form_lbl_name">Your Name</label>
-                  <input type="text" id="clientName" name="name" class="form-input" placeholder="Full name" required>
+                  <label for="clientName" class="form-label">Your Name</label>
+                  <input type="text" id="clientName" name="name" class="form-input" placeholder="Full name" autocomplete="name" required>
                 </div>
                 <div class="form-group">
-                  <label for="clientEmail" class="form-label" data-i18n="form_lbl_email">Business Email</label>
-                  <input type="email" id="clientEmail" name="email" class="form-input" placeholder="name@company.com" required>
+                  <label for="clientEmail" class="form-label">Business Email</label>
+                  <input type="email" id="clientEmail" name="email" class="form-input" placeholder="name@company.com" autocomplete="email" required>
                 </div>
               </div>
 
               <div class="form-group">
-                <label for="projectScope" class="form-label" data-i18n="form_lbl_scope">What is your main project goal?</label>
+                <label for="projectScope" class="form-label">What do you need help with?</label>
                 <select id="projectScope" name="engagement_type" class="form-input form-select" required>
-                  <option value="" disabled selected data-i18n="opt_placeholder">Select Your Project Goal</option>
-                  <option value="Build a New Web App or SaaS Platform" data-i18n="opt_1">Build a New Web App or SaaS Platform</option>
-                  <option value="Add AI Assistants or Automate Workflows" data-i18n="opt_2">Add AI Assistants or Automate Workflows</option>
-                  <option value="Build a Mobile App Backend" data-i18n="opt_3">Build a Mobile App Backend</option>
-                  <option value="Speed Up Platform & Reduce Server Costs" data-i18n="opt_4">Speed Up Platform &amp; Reduce Server Costs</option>
+                  <option value="" disabled selected>Select Project Scope or Engagement Model</option>
+                  <option value="End-to-End Web App or SaaS Build (0-to-1)" data-scope-key="full_build">End-to-End Web App or SaaS Build (0-to-1)</option>
+                  <option value="Focused Sprint: Feature, Payment Checkout, or Fix" data-scope-key="sprint">Focused Sprint: Feature, Payment Checkout, or Fix</option>
+                  <option value="24/7 AI Assistant or Workflow Automation" data-scope-key="ai_automation">24/7 AI Assistant or Workflow Automation</option>
+                  <option value="Mobile App Backend & Real-Time APIs" data-scope-key="mobile_backend">Mobile App Backend &amp; Real-Time APIs</option>
+                  <option value="System Rescue, Speed Optimization, or Cloud Cost Reduction" data-scope-key="rescue_speed">System Rescue, Speed Optimization, or Cloud Cost Reduction</option>
+                  <option value="Dedicated Technical Advisor / Monthly Retainer" data-scope-key="retainer">Dedicated Technical Advisor / Monthly Retainer</option>
                 </select>
               </div>
 
               <div class="form-group">
-                <label for="projectDetails" class="form-label" data-i18n="form_lbl_details">Tell me briefly about your project and timeline</label>
-                <textarea id="projectDetails" name="message" class="form-input form-textarea" rows="3" placeholder="Tell me briefly about what you are looking to build, desired timeline, or key objectives..." required></textarea>
+                <label for="projectDetails" class="form-label">Project summary &amp; target timeline</label>
+                <textarea id="projectDetails" name="message" class="form-input form-textarea" rows="3" placeholder="Briefly describe what you want to build or fix, key integrations (such as Stripe, QRIS, WhatsApp, or AI), and your target launch window..." required></textarea>
               </div>
 
               <button type="submit" class="btn btn--primary btn--full btn--large" id="submitBtn">
-                <span class="btn__text" data-i18n="btn_submit">Send Project Inquiry</span>
-                <span class="btn__loading" style="display:none;" data-i18n="btn_submitting">Sending Inquiry...</span>
-                <span class="btn__success" style="display:none;" data-i18n="btn_success">Inquiry Sent Successfully!</span>
+                <span class="btn__text">Send Project Inquiry</span>
+                <span class="btn__loading" style="display:none;">Sending Inquiry...</span>
+                <span class="btn__success" style="display:none;">Inquiry Sent!</span>
               </button>
+
+              <p class="form-sla-note">Direct reply from Eric within 1 business day (UTC+7). Initial scope discussion is free; mutual NDA available on request.</p>
 
               <div class="form-status" id="formStatus" aria-live="polite"></div>
             </form>
           </div>
-
         </div>
-
       </div>
     </section>
-
   </main>
 
-  <!-- Executive Footer -->
   <footer class="footer">
     <div class="container footer__container">
       <div class="footer__left">
@@ -890,13 +871,13 @@
           <div class="brand__logo">EA</div>
           <span class="brand__name">ERIC ANTHONY</span>
         </div>
-        <p class="footer__desc" data-i18n="footer_desc">Senior Product Engineer &amp; Technical Partner helping businesses launch and scale reliable digital products.</p>
+        <p class="footer__desc">Senior Product Engineer &amp; Technical Partner building custom web applications, payment checkouts, and AI workflow automations.</p>
       </div>
       <div class="footer__right">
-        <p data-i18n="footer_copy">&copy; 2026 Eric Anthony. All rights reserved.</p>
-        <p class="footer__sub" data-i18n="footer_sub">Based in Jakarta, Indonesia · Serving Global Clients</p>
+        <p>&copy; 2026 Eric Anthony. All rights reserved.</p>
+        <p class="footer__sub">Based in Jakarta, Indonesia · Serving Local &amp; Global Clients</p>
         <div class="footer__recruiter">
-          <a href="https://ericanthonywu.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="footer__recruiter-link" data-i18n="footer_recruiter_link">
+          <a href="https://ericanthonywu.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="footer__recruiter-link">
             <span>Looking for technical CV &amp; engineering portfolio? View Engineer CV</span>
           </a>
         </div>
@@ -904,9 +885,8 @@
     </div>
   </footer>
 
-  <script src="script.js?v=2.2"></script>
+  <script src="/script.js?v=2.3"></script>
 
-  <!-- Structured Schema.org Enterprise Graph Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -917,23 +897,21 @@
         "name": "Eric Anthony",
         "givenName": "Eric",
         "familyName": "Anthony",
-        "url": "https://ericanthonywu.github.io",
+        "url": "https://ericanthonywu.github.io/",
         "email": "ericanthonywu89@gmail.com",
         "jobTitle": "Senior Product Engineer & Technical Partner",
-        "description": "Senior Product Engineer and Technical Partner helping founders and business leaders build fast web apps, automate operations with AI, and launch reliable digital products.",
-        "image": "https://ericanthonywu.github.io/icons/og-image.png",
+        "description": "Senior Product Engineer and Technical Partner working directly with founders and business teams to build custom web applications, payment checkouts, and AI workflow automations.",
         "sameAs": [
           "https://www.linkedin.com/in/ericanthonywu/",
           "https://github.com/ericanthonywu"
         ],
         "knowsAbout": [
-          "Web Applications",
+          "Custom Web Applications",
           "SaaS Development",
-          "AI Assistants & Automations",
+          "AI Assistants & Workflow Automation",
+          "Payment Gateway Integration (Stripe, QRIS)",
           "Mobile App Backends",
-          "Stripe Payments",
-          "Cloud & Server Optimization",
-          "Full-Stack Development"
+          "Cloud & Server Cost Optimization"
         ],
         "alumniOf": {
           "@type": "EducationalOrganization",
@@ -943,79 +921,70 @@
       {
         "@type": "WebSite",
         "@id": "https://ericanthonywu.github.io/#website",
-        "url": "https://ericanthonywu.github.io",
-        "name": "Eric Anthony | Senior Product Engineer & Technical Partner",
-        "description": "I build custom web applications, payment integrations, and AI workflow automations for founders and businesses.",
+        "url": "https://ericanthonywu.github.io/",
+        "name": "Eric Anthony | Custom Web Apps, SaaS & AI Automation Engineer",
+        "description": "Direct senior engineering for custom web applications, payment integrations, and 24/7 AI workflow automations.",
         "publisher": {
           "@id": "https://ericanthonywu.github.io/#person"
         },
-        "inLanguage": ["en", "id"]
+        "inLanguage": "en"
       },
       {
         "@type": "ProfessionalService",
         "@id": "https://ericanthonywu.github.io/#service",
         "name": "Eric Anthony Technical Consulting",
-        "url": "https://ericanthonywu.github.io",
+        "url": "https://ericanthonywu.github.io/",
+        "logo": "https://ericanthonywu.github.io/icons/icon-512x512.png",
+        "image": "https://ericanthonywu.github.io/icons/og-image.png",
         "founder": {
           "@id": "https://ericanthonywu.github.io/#person"
         },
-        "priceRange": "$$$$",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Jakarta",
+          "addressCountry": "ID"
+        },
         "areaServed": [
-          {
-            "@type": "Country",
-            "name": "United States"
-          },
-          {
-            "@type": "Country",
-            "name": "United Kingdom"
-          },
-          {
-            "@type": "Country",
-            "name": "Singapore"
-          },
-          {
-            "@type": "Country",
-            "name": "Indonesia"
-          },
-          {
-            "@type": "Country",
-            "name": "Australia"
-          }
+          { "@type": "Country", "name": "Indonesia" },
+          { "@type": "Country", "name": "Singapore" },
+          { "@type": "Country", "name": "United States" },
+          { "@type": "Country", "name": "United Kingdom" },
+          { "@type": "Country", "name": "Australia" }
         ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
-          "name": "Digital Product & Engineering Services",
+          "name": "Custom Software & AI Engineering Services",
           "itemListElement": [
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
                 "name": "Custom Web Apps & SaaS Platforms",
-                "description": "Launch your custom web application, customer portal, or subscription platform with secure customer logins, automated billing, and easy management dashboards."
+                "description": "Custom web applications, B2B client portals, and subscription SaaS platforms with role-based logins, automated billing, and admin dashboards."
               }
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "AI Assistants & Workflow Automation",
-                "description": "Smart AI assistants that answer customer questions 24/7, search product catalogs instantly, and update CRM records automatically."
+                "name": "24/7 AI Assistants & Workflow Automation",
+                "description": "Custom AI assistants and automated workflows that answer buyer inquiries 24/7, search product catalogs, and sync qualified leads to CRM."
               }
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Mobile App Backends & Connected Systems",
-                "description": "Fast and reliable backends powering iOS and Android mobile apps, real-time messaging, and live GPS tracking."
+                "name": "Mobile App Backends & Real-Time APIs",
+                "description": "REST and real-time WebSocket backend systems powering iOS and Android apps, live GPS tracking, push notifications, and secure authentication."
               }
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Speed Optimization & Server Cost Savings",
-                "description": "Speed up screen loading and eliminate wasted monthly cloud hosting expenses with zero downtime."
+                "name": "System Rescue, Speed & Cloud Cost Optimization",
+                "description": "Codebase audits, bug fixes for unfinished systems, database query optimization, and monthly cloud hosting cost reduction without downtime."
               }
             }
           ]
@@ -1024,13 +993,14 @@
       {
         "@type": "FAQPage",
         "@id": "https://ericanthonywu.github.io/#faq",
+        "inLanguage": "en",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Who owns the code and intellectual property?",
+            "name": "Who owns the source code and intellectual property?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You own 100% of all intellectual property, source code, repositories, and credentials upon milestone delivery. No proprietary lock-in, no hidden licensing fees."
+              "text": "You own 100% of all intellectual property, source code, Git repositories, database schemas, and cloud credentials upon milestone payment. There is no vendor lock-in and no recurring license fee."
             }
           },
           {
@@ -1038,7 +1008,31 @@
             "name": "Do you sign a Non-Disclosure Agreement (NDA)?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. I routinely sign mutual NDAs before reviewing proprietary data, trade secrets, or detailed technical specifications with international founders and corporate clients."
+              "text": "Yes. I sign mutual NDAs before reviewing internal business workflows, proprietary data, or product specifications with founders and corporate teams."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does a typical MVP or feature sprint take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Focused feature, payment checkout, or speed optimization sprints typically take 1 to 3 weeks. A complete 0-to-1 web application or SaaS MVP typically launches within 4 to 8 weeks, with a live staging preview shared at every milestone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are project payments structured?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Projects are billed per agreed milestone rather than open-ended hourly billing. Each milestone lists concrete deliverables that you verify on a live staging link before handover. For ongoing advisory and continuous development, monthly retainers reserve dedicated weekly hours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you take over, fix, or speed up an existing codebase built by another team?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. I regularly audit inherited web and backend repositories, fix broken payment or checkout flows, resolve database bottlenecks, and cut wasted cloud server expenses without interrupting active customers."
             }
           }
         ]

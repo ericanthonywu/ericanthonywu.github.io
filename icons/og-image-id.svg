@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="34" y="32" width="1132" height="566" rx="22" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="34" y="32" width="1132" height="10" rx="5" fill="#2563eb"/>
+  <rect x="72" y="67" width="44" height="44" rx="10" fill="#0f172a"/>
+  <rect x="72" y="105" width="44" height="6" rx="3" fill="#2563eb"/>
+  <text x="94" y="87" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="middle" dominant-baseline="central">EA</text>
+  <text x="127" y="84" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="18" font-weight="800" fill="#0f172a">ERIC ANTHONY</text>
+  <text x="127" y="104" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="11.5" font-weight="600" fill="#475569">Senior Product Engineer &amp; Technical Partner</text>
+  <rect x="716" y="74" width="412" height="30" rx="15" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+  <circle cx="732" cy="89" r="4" fill="#047857"/>
+  <text x="744" y="93" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="12.5" font-weight="700" fill="#047857">Tersedia untuk Proyek Baru · Jakarta (WIB) &amp; Global</text>
+  <line x1="72" y1="130" x2="1128" y2="130" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="72" y="210" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="42" font-weight="800" fill="#0f172a">Aplikasi Web Kustom, SaaS</text>
+  <text x="72" y="263" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="42" font-weight="800" fill="#2563eb">&amp; Otomasi Alur Kerja AI</text>
+  <text x="72" y="312" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="18" fill="#334155">Eksekusi langsung engineer senior tanpa birokrasi agensi.</text>
+  <text x="72" y="339" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="18" fill="#334155">Integrasi pembayaran QRIS &amp; Stripe, asisten AI 24/7,</text>
+  <text x="72" y="366" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="18" fill="#334155">serta 100% hak milik penuh atas kode sumber Anda.</text>
+  <g font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="13" font-weight="700" fill="#0f172a">
+    <rect x="72" y="450" width="156" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="150" y="470" text-anchor="middle">Web App &amp; MVP SaaS</text>
+    <rect x="238" y="450" width="110" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="293" y="470" text-anchor="middle">QRIS &amp; Stripe</text>
+    <rect x="358" y="450" width="122" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="419" y="470" text-anchor="middle">Asisten AI 24/7</text>
+    <rect x="490" y="450" width="138" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="559" y="470" text-anchor="middle">Perbaikan Sistem</text>
+  </g>
+  <rect x="740" y="156" width="388" height="336" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="758" y="180" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="12" font-weight="800" fill="#2563eb">LAYANAN UTAMA</text>
+  <rect x="754" y="196" width="360" height="86" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="768" y="210" width="216" height="22" rx="5" fill="#eff6ff"/>
+  <text x="776" y="225" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#2563eb">01 WEB APP &amp; PLATFORM SAAS</text>
+  <text x="768" y="258" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Portal pelanggan, admin &amp; langganan</text>
+  <rect x="754" y="293" width="360" height="86" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="768" y="307" width="212" height="22" rx="5" fill="#ecfdf5"/>
+  <text x="776" y="322" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#047857">02 PEMBAYARAN &amp; OTOMASI AI</text>
+  <text x="768" y="355" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">QRIS, Stripe &amp; asisten prospek 24/7</text>
+  <rect x="754" y="390" width="360" height="86" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="768" y="404" width="216" height="22" rx="5" fill="#eef2ff"/>
+  <text x="776" y="419" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#4338ca">03 OPTIMASI &amp; BIAYA SERVER</text>
+  <text x="768" y="452" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="13.5" font-weight="600" fill="#0f172a">Perbaikan sistem &amp; hemat tagihan cloud</text>
+  <line x1="72" y1="518" x2="1128" y2="518" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="72" y="552" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="18" font-weight="800" fill="#2563eb">ericanthonywu.github.io/id/</text>
+  <text x="1128" y="552" font-family="'Plus Jakarta Sans', 'Ubuntu', sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="end">Rekam Jejak: GoPay · Halodoc · Noice · 1Engage · The Luxe Week</text>
+</svg>

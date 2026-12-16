@@ -1,16 +1,17 @@
-const CACHE_NAME = 'ea-portfolio-v2-cache-v3';
+const CACHE_NAME = 'ea-consulting-cache-v5';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
+  '/id/',
+  '/id/index.html',
   '/styles.css',
+  '/styles.css?v=2.3',
   '/script.js',
+  '/script.js?v=2.3',
   '/manifest.json',
-  '/vendor/gsap.min.js',
-  '/vendor/ScrollTrigger.min.js',
-  '/vendor/SplitText.min.js',
-  '/vendor/ScrambleTextPlugin.min.js',
   '/icons/icon-72x72.svg',
-  '/icons/icon-192x192.svg'
+  '/icons/icon-192x192.png',
+  '/icons/apple-touch-icon.png'
 ];
 
 self.addEventListener('install', (event) => {
@@ -38,7 +39,6 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
-  // Network-first strategy for dynamic pages, falling back to cache
   if (event.request.method !== 'GET') return;
 
   event.respondWith(
@@ -56,7 +56,8 @@ self.addEventListener('fetch', (event) => {
         return caches.match(event.request).then((cached) => {
           if (cached) return cached;
           if (event.request.headers.get('accept')?.includes('text/html')) {
-            return caches.match('/index.html');
+            const isId = new URL(event.request.url).pathname.startsWith('/id');
+            return caches.match(isId ? '/id/index.html' : '/index.html');
           }
         });
       })
