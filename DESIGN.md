@@ -46,7 +46,7 @@ Reading this as: compact personal & client engineering website for Eric Anthony 
 ## Written Reasons for Major Visual Decisions (R-31)
 - **Brand continuity over template cloning**: Adopting `abdillahadam.web.id`'s ultra-compact, scannable rhythm and visual project showcase while preserving Eric's Slate-White & Royal Cobalt tokens keeps his personal site and `/portfolio/` unified.
 - **RHYTHM 3 across 5 distinct sections**:
-  1. Hero + inline stack & company strip (`#f8fafc`): editorial headline, 1-sentence positioning, 2 actions, official dual-theme core stack logos (with text `.stack-chip` fallback when no logo exists) & a horizontal left-to-right infinite-scrolling company logo carousel (`assets/logos/`, pause on hover/focus, static fallback on reduced motion).
+  1. Hero + inline stack & company strip (`#f8fafc`): editorial headline, 1-sentence positioning, 2 actions, compact text stack chips (SEO-indexable) & a horizontal left-to-right infinite-scrolling company logo carousel (`assets/logos/`, pause on hover/focus, static fallback on reduced motion).
   2. Services (`#services` on `#eef2f6`): 1/3 sticky intro + 2/3 two-card split (Businesses vs Product Teams) with 3 concise bullets per card.
   3. Selected Work (`#work` on `#f8fafc`): 1/3 sticky intro + symmetric 2x2 showcase of real browser-framed live screenshots (`maremeresto.com`, `theluxeweek.com`, `1engage.ai`, `socialbread.id`) with 1-line descriptions.
   4. About & Experience (`#about` on `#eef2f6`): asymmetric 5/7 split with 2-sentence bio and CV link on the left, and a single-line-per-company chronological ledger using official dual-theme company logos on the right.

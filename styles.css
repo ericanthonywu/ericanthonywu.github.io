@@ -682,9 +682,7 @@ img {
 .stack-chip {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  padding: 8px 12px;
+  padding: 5px 10px;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
@@ -692,46 +690,6 @@ img {
   font-size: 12px;
   font-weight: 500;
   color: var(--ink-primary);
-}
-
-.stack-chip--logo {
-  padding: 8px 12px;
-}
-
-.stack-logo {
-  display: block;
-  height: 19px;
-  width: auto;
-  max-width: 124px;
-  object-fit: contain;
-}
-
-.stack-logo--go {
-  height: 17px;
-}
-
-.stack-logo--next {
-  height: 15px;
-}
-
-.stack-logo--python {
-  height: 21px;
-}
-
-.stack-logo--pg {
-  height: 20px;
-}
-
-.stack-logo--light {
-  display: none;
-}
-
-[data-theme="light"] .stack-logo--dark {
-  display: none;
-}
-
-[data-theme="light"] .stack-logo--light {
-  display: block;
 }
 
 .company-marquee {
