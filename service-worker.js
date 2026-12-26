@@ -1,10 +1,10 @@
-const CACHE_NAME = 'ea-consulting-cache-v12';
+const CACHE_NAME = 'ea-consulting-cache-v13';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
   '/id/',
   '/id/index.html',
-  '/styles.css?v=3.5',
+  '/styles.css?v=3.6',
   '/script.js?v=3.3',
   '/manifest.json',
   '/assets/logos/go-dark.svg',

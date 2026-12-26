@@ -653,8 +653,10 @@ img {
 
 .trust-strip__box {
   display: grid;
-  grid-template-columns: 1.15fr 1fr;
-  gap: 20px;
+  grid-template-columns: minmax(0, 620px) minmax(240px, 280px);
+  justify-content: space-between;
+  align-items: start;
+  gap: 28px;
   padding-top: 18px;
   border-top: 1px solid var(--border-subtle);
 }
@@ -733,6 +735,58 @@ img {
   display: block;
 }
 
+.company-marquee {
+  position: relative;
+  height: 108px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
+}
+
+.company-marquee__track {
+  display: flex;
+  flex-direction: column;
+  will-change: transform;
+  animation: company-marquee-y 16s linear infinite;
+}
+
+.company-marquee:hover .company-marquee__track {
+  animation-play-state: paused;
+}
+
+.company-marquee:has(:focus-visible) {
+  height: auto;
+  overflow: visible;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+.company-marquee:has(:focus-visible) .company-marquee__track {
+  animation: none;
+  transform: none;
+}
+
+.company-marquee:has(:focus-visible) .company-marquee__group[aria-hidden="true"] {
+  display: none;
+}
+
+.company-marquee__group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 8px;
+  flex-shrink: 0;
+}
+
+@keyframes company-marquee-y {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, -50%, 0);
+  }
+}
+
 .company-link {
   display: inline-flex;
   align-items: center;
@@ -744,6 +798,10 @@ img {
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
   transition: border-color var(--ease), background-color var(--ease);
+}
+
+.company-marquee .company-link {
+  width: 100%;
 }
 
 .company-link:hover {
@@ -1258,6 +1316,10 @@ img {
     gap: 22px;
   }
 
+  .company-marquee {
+    max-width: 360px;
+  }
+
   .split-layout__intro {
     position: static;
   }
@@ -1341,5 +1403,31 @@ img {
   .project-card:hover,
   .btn:active {
     transform: none !important;
+  }
+
+  .company-marquee {
+    height: auto;
+    overflow: visible;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .company-marquee__track {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .company-marquee__group {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-bottom: 0;
+  }
+
+  .company-marquee__group[aria-hidden="true"] {
+    display: none;
+  }
+
+  .company-marquee .company-link {
+    width: auto;
   }
 }
