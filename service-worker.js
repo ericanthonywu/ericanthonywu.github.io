@@ -1,14 +1,16 @@
-const CACHE_NAME = 'ea-consulting-cache-v5';
+const CACHE_NAME = 'ea-consulting-cache-v9';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
   '/id/',
   '/id/index.html',
-  '/styles.css',
-  '/styles.css?v=2.3',
-  '/script.js',
-  '/script.js?v=2.3',
+  '/styles.css?v=3.3',
+  '/script.js?v=3.3',
   '/manifest.json',
+  '/assets/projects/mareme.webp',
+  '/assets/projects/luxeweek.webp',
+  '/assets/projects/1engage.webp',
+  '/assets/projects/socialbread.webp',
   '/icons/icon-72x72.svg',
   '/icons/icon-192x192.png',
   '/icons/apple-touch-icon.png'
