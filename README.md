@@ -1,4 +1,4 @@
-# Eric Anthony: Custom Web Apps, Payments & AI Systems
+# Eric Anthony: Custom Web Apps, Payments & AI Workflows
 
 Personal & consulting website for Eric Anthony: [https://ericanthonywu.github.io](https://ericanthonywu.github.io) (English) and [https://ericanthonywu.github.io/id/](https://ericanthonywu.github.io/id/) (Bahasa Indonesia).
 

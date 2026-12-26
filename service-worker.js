@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ea-consulting-cache-v9';
+const CACHE_NAME = 'ea-consulting-cache-v10';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
