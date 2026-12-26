@@ -266,6 +266,149 @@ ${data.message || ''}`);
     });
   }
 
+  function initCompanyMarquee() {
+    const marquee = document.querySelector('.company-marquee');
+    const track = marquee ? marquee.querySelector('.company-marquee__track') : null;
+    const firstGroup = track ? track.querySelector('.company-marquee__group') : null;
+    if (!marquee || !track || !firstGroup) return;
+
+    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reducedMotion) return;
+
+    const DURATION_SEC = 22;
+    const RESUME_DELAY_MS = 1200;
+    const DRAG_THRESHOLD_PX = 5;
+
+    let groupWidth = 0;
+    let offsetX = 0;
+    let isHovering = false;
+    let isDragging = false;
+    let hasMoved = false;
+    let suppressClick = false;
+    let pointerId = null;
+    let startX = 0;
+    let startOffset = 0;
+    let resumeAt = 0;
+    let lastTime = 0;
+
+    function wrapOffset(value) {
+      if (groupWidth <= 0) return 0;
+      let wrapped = value % groupWidth;
+      if (wrapped >= 0) wrapped -= groupWidth;
+      return wrapped;
+    }
+
+    function render() {
+      track.style.transform = `translate3d(${offsetX}px, 0, 0)`;
+    }
+
+    function measure() {
+      const nextWidth = firstGroup.getBoundingClientRect().width;
+      if (nextWidth > 0) {
+        const initialized = groupWidth > 0;
+        groupWidth = nextWidth;
+        offsetX = initialized ? wrapOffset(offsetX) : -groupWidth;
+        render();
+      }
+    }
+
+    marquee.classList.add('is-interactive');
+    measure();
+
+    if (window.ResizeObserver) {
+      new ResizeObserver(measure).observe(firstGroup);
+    } else {
+      window.addEventListener('resize', measure, { passive: true });
+    }
+
+    marquee.addEventListener('dragstart', (e) => e.preventDefault());
+
+    marquee.addEventListener('pointerenter', (e) => {
+      if (e.pointerType === 'mouse') isHovering = true;
+    });
+
+    marquee.addEventListener('pointerleave', (e) => {
+      if (e.pointerType === 'mouse') isHovering = false;
+    });
+
+    marquee.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      if (marquee.matches(':has(:focus-visible)')) return;
+      isDragging = true;
+      hasMoved = false;
+      pointerId = e.pointerId;
+      startX = e.clientX;
+      startOffset = offsetX;
+      marquee.classList.add('is-dragging');
+    });
+
+    marquee.addEventListener('pointermove', (e) => {
+      if (!isDragging || e.pointerId !== pointerId) return;
+      const dx = e.clientX - startX;
+      if (!hasMoved && Math.abs(dx) > DRAG_THRESHOLD_PX) {
+        hasMoved = true;
+        if (marquee.setPointerCapture) {
+          try { marquee.setPointerCapture(pointerId); } catch (err) {}
+        }
+      }
+      if (hasMoved) {
+        offsetX = wrapOffset(startOffset + dx);
+        render();
+      }
+    });
+
+    function endDrag(e) {
+      if (!isDragging || (pointerId !== null && e.pointerId !== pointerId)) return;
+      if (hasMoved) {
+        suppressClick = true;
+        resumeAt = performance.now() + RESUME_DELAY_MS;
+        setTimeout(() => { suppressClick = false; }, 0);
+      }
+      if (marquee.releasePointerCapture && marquee.hasPointerCapture && marquee.hasPointerCapture(e.pointerId)) {
+        try { marquee.releasePointerCapture(e.pointerId); } catch (err) {}
+      }
+      isDragging = false;
+      pointerId = null;
+      hasMoved = false;
+      marquee.classList.remove('is-dragging');
+    }
+
+    marquee.addEventListener('pointerup', endDrag);
+    marquee.addEventListener('pointercancel', endDrag);
+
+    marquee.addEventListener('click', (e) => {
+      if (suppressClick) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+    }, true);
+
+    marquee.addEventListener('wheel', (e) => {
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+      if (marquee.matches(':has(:focus-visible)')) return;
+      e.preventDefault();
+      offsetX = wrapOffset(offsetX - e.deltaX);
+      resumeAt = performance.now() + RESUME_DELAY_MS;
+      render();
+    }, { passive: false });
+
+    function tick(now) {
+      if (!lastTime) lastTime = now;
+      const dt = Math.min((now - lastTime) / 1000, 0.05);
+      lastTime = now;
+
+      const focusPaused = marquee.matches(':has(:focus-visible)');
+      if (!isDragging && !isHovering && !focusPaused && now >= resumeAt && groupWidth > 0) {
+        const speed = groupWidth / DURATION_SEC;
+        offsetX = wrapOffset(offsetX + speed * dt);
+        render();
+      }
+      requestAnimationFrame(tick);
+    }
+
+    requestAnimationFrame(tick);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initThemeToggle();
     initLanguageLinks();
@@ -273,5 +416,6 @@ ${data.message || ''}`);
     initMobileMenu();
     initCopyEmail();
     initContactForm();
+    initCompanyMarquee();
   });
 })();

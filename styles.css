@@ -700,12 +700,27 @@ img {
   mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
 }
 
+.company-marquee.is-interactive {
+  cursor: grab;
+  touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.company-marquee.is-dragging {
+  cursor: grabbing;
+}
+
 .company-marquee__track {
   display: flex;
   flex-direction: row;
   width: max-content;
   will-change: transform;
   animation: company-marquee-x 22s linear infinite;
+}
+
+.company-marquee.is-interactive .company-marquee__track {
+  animation: none;
 }
 
 .company-marquee:hover .company-marquee__track {
@@ -721,7 +736,7 @@ img {
 .company-marquee:has(:focus-visible) .company-marquee__track {
   width: auto;
   animation: none;
-  transform: none;
+  transform: none !important;
 }
 
 .company-marquee:has(:focus-visible) .company-marquee__group {
@@ -792,6 +807,10 @@ img {
 
 .company-logo--ajaib {
   height: 21px;
+}
+
+.company-logo--goto {
+  height: 22px;
 }
 
 .company-logo--light {
