@@ -1,12 +1,21 @@
-const CACHE_NAME = 'ea-consulting-cache-v10';
+const CACHE_NAME = 'ea-consulting-cache-v11';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
   '/id/',
   '/id/index.html',
-  '/styles.css?v=3.3',
+  '/styles.css?v=3.4',
   '/script.js?v=3.3',
   '/manifest.json',
+  '/assets/logos/gopay-dark.svg',
+  '/assets/logos/gopay-light.svg',
+  '/assets/logos/1engage-dark.svg',
+  '/assets/logos/1engage-light.svg',
+  '/assets/logos/noice-dark.svg',
+  '/assets/logos/noice-light.svg',
+  '/assets/logos/halodoc.webp',
+  '/assets/logos/ajaib-dark.svg',
+  '/assets/logos/ajaib-light.svg',
   '/assets/projects/mareme.webp',
   '/assets/projects/luxeweek.webp',
   '/assets/projects/1engage.webp',
