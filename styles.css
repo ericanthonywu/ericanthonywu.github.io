@@ -925,6 +925,36 @@ img {
   border-top: 3px solid var(--accent-solid);
 }
 
+@media (min-width: 761px) {
+  .project-card--featured {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+
+  .project-card--featured .browser-bar {
+    grid-column: 1 / -1;
+  }
+
+  .project-card--featured .project-card__media {
+    border-bottom: none;
+    border-right: 1px solid var(--border-hairline);
+  }
+
+  .project-card--featured .project-card__body {
+    padding: 20px 22px 16px;
+    justify-content: center;
+  }
+}
+
+.project-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
 .browser-bar {
   display: flex;
   align-items: center;
